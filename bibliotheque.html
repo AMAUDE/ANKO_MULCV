@@ -15,6 +15,7 @@
   <div class="tabs" id="tabs"></div>
   <div class="toolbar">
     <input id="q" type="search" placeholder="Rechercher dans le catalogue de cette direction…">
+    <select id="loc"><option value="">Toutes les localités</option></select>
     <select id="dr" hidden></select>
   </div>
   <div class="folders" id="folders"></div>
@@ -27,14 +28,15 @@ const $ = (id) => document.getElementById(id);
 let B = {}, cur = "dtc";
 const EXT = { pdf: "PDF", word: "Word", dwg: "DWG" };
 
-const inDr = (it) => $("dr").hidden || !$("dr").value || !it.direction || it.direction === $("dr").value;
+const inDr = (it) => ($("dr").hidden || !$("dr").value || !it.direction || it.direction === $("dr").value)
+  && (!$("loc").value || it.localite === $("loc").value);
 function physList(items, q) {
-  const r = items.filter((i) => inDr(i) && (!q || ANKO.norm(`${i.titre} ${i.reference} ${i.localisation}`).includes(q)));
-  return { n: r.length, html: r.map((i) => `<li><div><b>${ANKO.esc(i.titre)}</b><small>Réf. ${ANKO.esc(i.reference)} · ${i.annee} · ${ANKO.esc(i.localisation)}</small></div></li>`).join("") || '<li class="empty">Aucun élément.</li>' };
+  const r = items.filter((i) => inDr(i) && (!q || ANKO.norm(`${i.titre} ${i.reference} ${i.localisation} ${i.localite || ""}`).includes(q)));
+  return { n: r.length, html: r.map((i) => `<li><div><b>${ANKO.esc(i.titre)}</b><small>${[`Réf. ${ANKO.esc(i.reference)}`, i.annee, ANKO.esc(i.localisation), ANKO.esc(i.localite || "")].filter(Boolean).join(" · ")}</small></div></li>`).join("") || '<li class="empty">Aucun élément.</li>' };
 }
 function numList(items, q) {
-  const r = items.filter((i) => inDr(i) && (!q || ANKO.norm(i.titre).includes(q)));
-  return { n: r.length, html: r.map((i) => `<li><div><b>${ANKO.esc(i.titre)}</b><small>${ANKO.fmtDate(i.date)} · ${ANKO.fmtSize(i.taille || 0)}</small></div><a class="btn small green" href="${ANKO.esc(i.fichier)}" download>Télécharger</a></li>`).join("") || '<li class="empty">Aucun fichier.</li>' };
+  const r = items.filter((i) => inDr(i) && (!q || ANKO.norm(`${i.titre} ${i.sous_titre || ""} ${i.localite || ""}`).includes(q)));
+  return { n: r.length, html: r.map((i) => `<li><div><b>${ANKO.esc(i.titre)}</b><small>${[ANKO.esc(i.sous_titre || ""), i.date ? ANKO.fmtDate(i.date) : "", i.taille ? ANKO.fmtSize(i.taille) : "", ANKO.esc(i.localite || "")].filter(Boolean).join(" · ")}</small></div>${i.fichier ? `<a class="btn small green" href="${ANKO.esc(i.fichier)}" download>Télécharger</a>` : '<span class="count" style="white-space:nowrap;background:#e9ecef;color:#555" title="Fichier non publié en ligne">Consultable au MULCV</span>'}</li>`).join("") || '<li class="empty">Aucun fichier.</li>' };
 }
 function draw() {
   const d = B[cur]; if (!d) { $("folders").innerHTML = '<p class="empty">Aucune donnée pour cette direction.</p>'; return; }
@@ -43,7 +45,7 @@ function draw() {
   const p = d.physique || {}, n = d.numerique || {};
   $("folders").innerHTML =
     sec("📁 Fichiers physiques", [["Documents", physList(p.documents || [], q), 1], ["Cartes", physList(p.cartes || [], q)]]) +
-    sec("💾 Fichiers numériques", [["PDF", numList(n.pdf || [], q), 1], ["Word", numList(n.word || [], q)], ["DWG", numList(n.dwg || [], q)]]);
+    sec("💾 Fichiers numériques", [["PDF", numList(n.pdf || [], q), 1], ["Word", numList(n.word || [], q)], ["Excel", numList(n.excel || [], q)], ["DWG / DXF", numList(n.dwg || [], q)], ["SIG (Shapefile, GeoPackage)", numList(n.sig || [], q)], ["Plans scannés géoréférencés (TIF)", numList(n.tif || [], q)]].filter(([, o], i) => i < 2 || o.n));
 }
 function setSource(k) {
   cur = k;
@@ -57,9 +59,13 @@ function setSource(k) {
   $("tabs").innerHTML = keys.map((k) => `<button class="tab" data-k="${k}">${ANKO.esc(cfg.sources[k].label)}</button>`).join("");
   document.querySelectorAll(".tab").forEach((t) => t.onclick = () => setSource(t.dataset.k));
   $("dr").innerHTML = '<option value="">Toutes les directions</option>' + (cfg.directions_secteur || []).map((d) => `<option>${ANKO.esc(d)}</option>`).join("");
-  $("dr").onchange = draw; $("q").oninput = draw;
+  const locs = new Set(); Object.values(B).forEach((d) => Object.values(d).forEach((a) => Object.values(a).forEach((l) => l.forEach((i) => i.localite && locs.add(i.localite)))));
+  $("loc").innerHTML += [...locs].sort().map((l) => `<option>${ANKO.esc(l)}</option>`).join("");
+  if (!locs.size) $("loc").hidden = true;
+  $("dr").onchange = draw; $("q").oninput = draw; $("loc").onchange = draw;
   const qs = new URLSearchParams(location.search);
   if (qs.get("dr")) $("dr").value = qs.get("dr");
+  if (qs.get("localite")) $("loc").value = qs.get("localite");
   setSource(keys.includes(qs.get("source")) ? qs.get("source") : keys[0]);
 })();
 </script>

@@ -8,7 +8,7 @@
     "dudu":    { "sigle": "DUDU",   "label": "DUDU",          "nb_lotissements": 218, "logo": "assets/logos/dudu.svg",   "couleur": "#C45A00" },
     "secteur": { "sigle": "SECTEUR","label": "Secteur MULCV", "nb_lotissements": 126, "logo": "assets/logos/secteur.svg","couleur": "#7A2E8E" }
   },
-  "directions_secteur": ["DR Abidjan", "DR Bouaké", "DR Daloa", "DR San-Pédro", "DR Korhogo", "DR Man", "DR Yamoussoukro"],
+  "directions_secteur": ["DR Abidjan", "DR Bouaké", "DR Daloa", "DR San-Pédro", "DR Korhogo", "DR Man", "DR Yamoussoukro", "DR Grand-Bassam"],
   "partenaires": [
     { "nom": "Ministère de la Construction, du Logement et de l'Urbanisme", "sigle": "MULCV",  "role": "Maître d'ouvrage",            "logo": "assets/logos/mulcv.svg" },
     { "nom": "DTC",                                                        "sigle": "DTC",   "role": "Fournisseur de données",      "logo": "assets/logos/dtc.svg" },
