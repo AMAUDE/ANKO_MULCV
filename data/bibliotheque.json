@@ -1,1 +1,3060 @@
-{"dtc":{"physique":{"documents":[{"titre":"Registre des lotissements","reference":"DTC/DOC/816","annee":2017,"localisation":"Archives DTC - armoire 6"},{"titre":"Dossiers d'approbation","reference":"DTC/DOC/431","annee":2020,"localisation":"Archives DTC - armoire 2"},{"titre":"Correspondances officielles","reference":"DTC/DOC/601","annee":2018,"localisation":"Archives DTC - armoire 3"},{"titre":"Procès-verbaux de bornage","reference":"DTC/DOC/533","annee":2020,"localisation":"Archives DTC - armoire 5"}],"cartes":[{"titre":"Plan d'ensemble du territoire","reference":"DTC/CAR/388","annee":2018,"localisation":"Cartothèque DTC - tiroir 5"},{"titre":"Carte des lotissements approuvés","reference":"DTC/CAR/485","annee":2025,"localisation":"Cartothèque DTC - tiroir 3"},{"titre":"Planches cadastrales 1/5000","reference":"DTC/CAR/418","annee":2006,"localisation":"Cartothèque DTC - tiroir 9"}]},"numerique":{"pdf":[{"titre":"Rapport d'activités","fichier":"data/bibliotheque/dtc/pdf/rapport_dactivites.pdf","taille":682,"date":"2025-01-09"},{"titre":"Liste des lotissements transmis","fichier":"data/bibliotheque/dtc/pdf/liste_des_lotissements_transmis.pdf","taille":694,"date":"2024-08-16"},{"titre":"Arrêtés scannés","fichier":"data/bibliotheque/dtc/pdf/arrêtes_scannes.pdf","taille":678,"date":"2023-10-03"}],"word":[{"titre":"Note méthodologique","fichier":"data/bibliotheque/dtc/word/note_methodologique.docx","taille":61,"date":"2024-10-19"},{"titre":"Compte rendu de transmission","fichier":"data/bibliotheque/dtc/word/compte_rendu_de_transmission.docx","taille":61,"date":"2026-09-12"}],"dwg":[{"titre":"Plan masse lotissement (exemple)","fichier":"data/bibliotheque/dtc/dwg/plan_masse_lotissement_exemple.dwg","taille":61,"date":"2025-10-13"},{"titre":"Fond de plan cadastral (exemple)","fichier":"data/bibliotheque/dtc/dwg/fond_de_plan_cadastral_exemple.dwg","taille":61,"date":"2026-08-13"},{"titre":"ANGES EXTENSION – plan","sous_titre":"Fichier CITE DES ANGES EXTENSION.dxf","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE A – plan","sous_titre":"Fichier BETIGBO PARCELLE A.dxf","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE B – plan","sous_titre":"Fichier BETIGBO PARCELLE B.dxf","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE c – plan","sous_titre":"Fichier BETIGBO PARCELLE C.dxf","localite":"Grand-Bassam"},{"titre":"CITE SAMANDJE1 – plan","sous_titre":"Fichier Cite_samandjè1.dxf","localite":"Grand-Bassam"},{"titre":"CITE LAGUNAIRE – plan","sous_titre":"Fichier CITE LAGUNAIRE_02_05_2024 NOUV.dwg · Plan topo n° B-62 · édité 11 MAI 2020","localite":"Grand-Bassam"},{"titre":"CITE MED – plan","sous_titre":"Fichier CITE MEDWGS84_UTM30240120251.dxf","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE EXTENSION – plan","sous_titre":"Fichier MOCKEY-VILLE EXTENSION2.dwg · Plan topo n° B-46 · édité 26 SEPTEMBRE 2006","localite":"Grand-Bassam"},{"titre":"PAA1 – plan","sous_titre":"Fichier PAA1.dwg · Plan topo n° S-IV-140 · édité 15 JUIN 2020","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX – plan","sous_titre":"Fichier CITE DE LA PAIX DEFINITIF.dxf","localite":"Grand-Bassam"},{"titre":"PAIX ET JOIE29012026 – plan","sous_titre":"Fichier PAIX ET JOIE29012026.dwg · Plan topo n° B-70 · édité 24 FEVRIER 2026","localite":"Grand-Bassam"},{"titre":"VENISE – plan","sous_titre":"Fichier venise.dxf","localite":"Grand-Bassam"},{"titre":"VITRE II  RESIDENTIEL – plan","sous_titre":"Fichier VITRE II BON.dwg · Plan topo n° B-67 · édité 03 MAI 2022","localite":"Grand-Bassam"}]}},"dmissa":{"physique":{"documents":[{"titre":"Registre des lotissements","reference":"DMISSA/DOC/240","annee":2009,"localisation":"Archives DMISSA - armoire 1"},{"titre":"Dossiers d'approbation","reference":"DMISSA/DOC/887","annee":2015,"localisation":"Archives DMISSA - armoire 9"},{"titre":"Correspondances officielles","reference":"DMISSA/DOC/762","annee":2025,"localisation":"Archives DMISSA - armoire 8"},{"titre":"Procès-verbaux de bornage","reference":"DMISSA/DOC/669","annee":2025,"localisation":"Archives DMISSA - armoire 2"}],"cartes":[{"titre":"Plan d'ensemble du territoire","reference":"DMISSA/CAR/921","annee":2021,"localisation":"Cartothèque DMISSA - tiroir 9"},{"titre":"Carte des lotissements approuvés","reference":"DMISSA/CAR/285","annee":2019,"localisation":"Cartothèque DMISSA - tiroir 4"},{"titre":"Planches cadastrales 1/5000","reference":"DMISSA/CAR/932","annee":2009,"localisation":"Cartothèque DMISSA - tiroir 1"}]},"numerique":{"pdf":[{"titre":"Rapport d'activités","fichier":"data/bibliotheque/dmissa/pdf/rapport_dactivites.pdf","taille":685,"date":"2022-02-25"},{"titre":"Liste des lotissements transmis","fichier":"data/bibliotheque/dmissa/pdf/liste_des_lotissements_transmis.pdf","taille":697,"date":"2023-11-09"},{"titre":"Arrêtés scannés","fichier":"data/bibliotheque/dmissa/pdf/arrêtes_scannes.pdf","taille":681,"date":"2025-08-27"}],"word":[{"titre":"Note méthodologique","fichier":"data/bibliotheque/dmissa/word/note_methodologique.docx","taille":61,"date":"2026-03-09"},{"titre":"Compte rendu de transmission","fichier":"data/bibliotheque/dmissa/word/compte_rendu_de_transmission.docx","taille":61,"date":"2024-11-11"}],"dwg":[{"titre":"Plan masse lotissement (exemple)","fichier":"data/bibliotheque/dmissa/dwg/plan_masse_lotissement_exemple.dwg","taille":61,"date":"2022-11-06"},{"titre":"Fond de plan cadastral (exemple)","fichier":"data/bibliotheque/dmissa/dwg/fond_de_plan_cadastral_exemple.dwg","taille":61,"date":"2025-01-07"}],"sig":[{"titre":"Assemblage de la commune de Grand-Bassam (Shapefile)","sous_titre":"ASSEMBLAGE_COMMUNE_GRAND-BASSAM · plans scannés vectorisés, reliés par code-barre","localite":"Grand-Bassam"}]}},"dudu":{"physique":{"documents":[{"titre":"Registre des lotissements","reference":"DUDU/DOC/563","annee":2007,"localisation":"Archives DUDU - armoire 4"},{"titre":"Dossiers d'approbation","reference":"DUDU/DOC/892","annee":2018,"localisation":"Archives DUDU - armoire 6"},{"titre":"Correspondances officielles","reference":"DUDU/DOC/619","annee":2019,"localisation":"Archives DUDU - armoire 8"},{"titre":"Procès-verbaux de bornage","reference":"DUDU/DOC/415","annee":2022,"localisation":"Archives DUDU - armoire 3"}],"cartes":[{"titre":"Plan d'ensemble du territoire","reference":"DUDU/CAR/828","annee":2012,"localisation":"Cartothèque DUDU - tiroir 9"},{"titre":"Carte des lotissements approuvés","reference":"DUDU/CAR/771","annee":2015,"localisation":"Cartothèque DUDU - tiroir 6"},{"titre":"Planches cadastrales 1/5000","reference":"DUDU/CAR/688","annee":2008,"localisation":"Cartothèque DUDU - tiroir 6"},{"titre":"AZUR","reference":"a86-00000660","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"BASSAM CITE BELLE-FLEUR","reference":"a86-00001088","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"BASSAM ESPOIR","reference":"a86-00000902","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"BASSAM LAGUNAIRE","reference":"a86-00001569","annee":"NULL","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE  PARCELLE B","reference":"a86-00000551","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE A","reference":"a86-00000611","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE C","reference":"a86-00000610","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE ANOH GABRIEL","reference":"a86-00000349","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE ARC EN CIEL","reference":"a86-00001308","annee":"NULL","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"CITE D.S. IMMOBILIER","reference":"a86-00000360","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX","reference":"a86-00000458","annee":"2016","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX","reference":"a86-00000627","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX 1ère PARTIE","reference":"a86-00000422","annee":"2010","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES","reference":"a86-00000639","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES","reference":"a86-00000670","annee":"2016","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES RAJOUT","reference":"a86-00000697","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES RAJOUT","reference":"a86-00000707","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DIELIMAR","reference":"a86-00000668","annee":"2018","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE DIELIMAR","reference":"a86-00000671","annee":"2016","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE ECOVEL-CI","reference":"a86-00000470","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE LAGUNAIRE","reference":"a86-00000582","annee":"2015","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE LAGUNAIRE","reference":"a86-00000583","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE MED","reference":"a86-00000581","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE MED","reference":"a86-00000903","annee":"2006","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE OULADINE","reference":"a86-00000469","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE SIRIMA I","reference":"a86-00000708","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"CITE SIRIMA II ET III","reference":"a86-00000669","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"ECHENE","reference":"a86-00000695","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"EZE BENIE","reference":"a86-00000730","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"GRAND-BASSAM QUARTIER MOCKEY-VILLE","reference":"a86-00000142","annee":"1998","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"GRAND_BASSAM (QUARTIER FRANCE RESIDENTIEL )","reference":"a86-00000391","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"IMPERIAL 2ème Extension","reference":"a86-00000727","annee":"1959","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"KOUAME KONAN 119 ha","reference":"a86-00000709","annee":"2016","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"KOUAME KONAN 119 ha  MODIFIE (39 ha ) (COMMUNE DE GRAND-BASSAM )","reference":"a86-00001135","annee":"2016","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"Kouamé Konan","reference":"a86-00001573","annee":"NULL","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"LAKITE","reference":"a86-00000636","annee":"2013","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"LES PERLES DU CANAL","reference":"a86-00000362","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"LOTISSEMENT ALK","reference":"a86-00000197","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"LOTISSEMENT CITE ECOVEL-CI VILLAGE YAKASSE (S/P DE GRAND BASSAM)","reference":"a86-00001133","annee":"2019","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE COMPLEMENTAIRE","reference":"a86-00000390","annee":"2006","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE EXTENSION","reference":"a86-00000507","annee":"NULL","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"MONDOUKOU VILLAGE","reference":"a86-00000471","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"MONDOUKOU VILLAGE","reference":"a86-00000624","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"N'ZIMAKRO VILLAGE","reference":"a86-00000456","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"OCEAN-CANAL","reference":"a86-00000368","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"OPERATION TEBC BASSAM LAKITE (COMMUNE DE GRAND BASSAM)","reference":"a86-00001136","annee":"2016","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"OPERATION TEBC CIAT BASSAM(COMMUNE DE GRAND BASSAM )","reference":"a86-00001137","annee":"2016","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN","reference":"a86-00000584","annee":"2015","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN (COMMUNE DE GRAND BASSAM)","reference":"a86-00001138","annee":"NULL","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"QUARTIER FRANCE RESIDENTIEL","reference":"a86-00000731","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"VENISE","reference":"a86-00000637","annee":"2014","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"VILLAGE ARTISANAL","reference":"a86-00000421","annee":"2001","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"VITRE I-YAKASSE","reference":"a86-00001380","annee":"NULL","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"YAKASSE  EXTENSION","reference":"a86-00000693","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"YAKASSE CITE ESPOIR","reference":"a86-00000457","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"YAKASSE EXTENSION","reference":"a86-00000692","annee":"2019","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 1ère TRANCHE","reference":"a86-00000361","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 2ème TRANCHE","reference":"a86-00000363","annee":"2020","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 2ème TRANCHE (COMMUNE DE GRAND BASSAM)","reference":"a86-00001134","annee":"2020","localisation":"Archives DU – scan non retrouvé","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 3ème TRANCHE","reference":"a86-00000592","annee":"2021","localisation":"Archives DU – scanné (TIF)","localite":"Grand-Bassam"}]},"numerique":{"pdf":[{"titre":"Rapport d'activités","fichier":"data/bibliotheque/dudu/pdf/rapport_dactivites.pdf","taille":683,"date":"2024-06-22"},{"titre":"Liste des lotissements transmis","fichier":"data/bibliotheque/dudu/pdf/liste_des_lotissements_transmis.pdf","taille":695,"date":"2024-09-02"},{"titre":"Arrêtés scannés","fichier":"data/bibliotheque/dudu/pdf/arrêtes_scannes.pdf","taille":679,"date":"2023-02-01"}],"word":[{"titre":"Note méthodologique","fichier":"data/bibliotheque/dudu/word/note_methodologique.docx","taille":61,"date":"2022-10-12"},{"titre":"Compte rendu de transmission","fichier":"data/bibliotheque/dudu/word/compte_rendu_de_transmission.docx","taille":61,"date":"2026-08-25"}],"dwg":[{"titre":"Plan masse lotissement (exemple)","fichier":"data/bibliotheque/dudu/dwg/plan_masse_lotissement_exemple.dwg","taille":61,"date":"2022-02-21"},{"titre":"Fond de plan cadastral (exemple)","fichier":"data/bibliotheque/dudu/dwg/fond_de_plan_cadastral_exemple.dwg","taille":61,"date":"2022-07-05"}],"tif":[{"titre":"AZUR – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000660 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"BASSAM CITE BELLE-FLEUR – plan scanné géoréférencé","sous_titre":"Code-barre a86-00001088 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"BASSAM ESPOIR – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000902 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE  PARCELLE B – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000551 · croisillons, RMS 0.51 m","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE A – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000611 · croisillons, RMS 0.62 m","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE C – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000610 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE ANOH GABRIEL – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000349 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE D.S. IMMOBILIER – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000360 · croisillons, RMS 0.38 m","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000458 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000627 · georef v5 – plan complet","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX 1ère PARTIE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000422 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000639 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000670 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES RAJOUT – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000697 · croisillons, RMS 0.61 m","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES RAJOUT – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000707 · croisillons, RMS 0.81 m","localite":"Grand-Bassam"},{"titre":"CITE DIELIMAR – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000668 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE DIELIMAR – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000671 · georef v2 – version 2016 (≠ DMISSA 2018)","localite":"Grand-Bassam"},{"titre":"CITE ECOVEL-CI – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000470 · georef v4 – similitude sur DMISSA, RMS 0,66 m","localite":"Grand-Bassam"},{"titre":"CITE LAGUNAIRE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000582 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE LAGUNAIRE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000583 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE MED – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000581 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE MED – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000903 · georef v3 – projet 2006 complément","localite":"Grand-Bassam"},{"titre":"CITE OULADINE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000469 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"CITE SIRIMA I – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000708 · georef","localite":"Grand-Bassam"},{"titre":"CITE SIRIMA II ET III – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000669 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"ECHENE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000695 · croisillons, RMS 0.16 m","localite":"Grand-Bassam"},{"titre":"EZE BENIE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000730 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"GRAND-BASSAM QUARTIER MOCKEY-VILLE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000142 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"GRAND_BASSAM (QUARTIER FRANCE RESIDENTIEL ) – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000391 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"IMPERIAL 2ème Extension – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000727 · georef v2 (croisillons/traits)","localite":"Grand-Bassam"},{"titre":"KOUAME KONAN 119 ha – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000709 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"LAKITE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000636 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"LES PERLES DU CANAL – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000362 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"LOTISSEMENT ALK – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000197 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE COMPLEMENTAIRE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000390 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE EXTENSION – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000507 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"MONDOUKOU VILLAGE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000471 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"MONDOUKOU VILLAGE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000624 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"N'ZIMAKRO VILLAGE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000456 · croisillons, RMS 1.47 m","localite":"Grand-Bassam"},{"titre":"OCEAN-CANAL – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000368 · croisillons, RMS 0.83 m","localite":"Grand-Bassam"},{"titre":"PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000584 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"QUARTIER FRANCE RESIDENTIEL – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000731 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"VENISE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000637 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"VILLAGE ARTISANAL – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000421 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"YAKASSE  EXTENSION – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000693 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"YAKASSE CITE ESPOIR – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000457 · georef","localite":"Grand-Bassam"},{"titre":"YAKASSE EXTENSION – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000692 · traits_vecteur","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 1ère TRANCHE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000361 · croisillons, RMS 1.48 m","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 2ème TRANCHE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000363 · croisillons, RMS 0.92 m","localite":"Grand-Bassam"},{"titre":"YAKASSE N'ZIMANKRO 3ème TRANCHE – plan scanné géoréférencé","sous_titre":"Code-barre a86-00000592 · croisillons, RMS 0.80 m","localite":"Grand-Bassam"}]}},"secteur":{"physique":{"documents":[{"titre":"Registre des lotissements","reference":"Secteur MULCV/DOC/344","annee":2007,"localisation":"Archives Secteur MULCV - armoire 6"},{"titre":"Dossiers d'approbation","reference":"Secteur MULCV/DOC/352","annee":2018,"localisation":"Archives Secteur MULCV - armoire 5"},{"titre":"Correspondances officielles","reference":"Secteur MULCV/DOC/912","annee":2006,"localisation":"Archives Secteur MULCV - armoire 5"},{"titre":"Procès-verbaux de bornage","reference":"Secteur MULCV/DOC/244","annee":2010,"localisation":"Archives Secteur MULCV - armoire 1"},{"titre":"Liste des lotissements approuvés de Grand-Bassam","reference":"DC BASSAM – LISTE","localisation":"Direction MULCV Grand-Bassam","direction":"DR Grand-Bassam","localite":"Grand-Bassam"}],"cartes":[{"titre":"Plan d'ensemble du territoire","reference":"Secteur MULCV/CAR/665","annee":2011,"localisation":"Cartothèque Secteur MULCV - tiroir 4"},{"titre":"Carte des lotissements approuvés","reference":"Secteur MULCV/CAR/557","annee":2008,"localisation":"Cartothèque Secteur MULCV - tiroir 6"},{"titre":"Planches cadastrales 1/5000","reference":"Secteur MULCV/CAR/300","annee":2012,"localisation":"Cartothèque Secteur MULCV - tiroir 10"}]},"numerique":{"pdf":[{"titre":"Rapport d'activités","fichier":"data/bibliotheque/secteur/pdf/rapport_dactivites.pdf","taille":692,"date":"2023-04-19"},{"titre":"Liste des lotissements transmis","fichier":"data/bibliotheque/secteur/pdf/liste_des_lotissements_transmis.pdf","taille":704,"date":"2026-07-24"},{"titre":"Arrêtés scannés","fichier":"data/bibliotheque/secteur/pdf/arrêtes_scannes.pdf","taille":688,"date":"2022-05-16"},{"titre":"Arrêté – ALK","sous_titre":"N° 14-0780/MCLAU/DGUF/DU/SDAF","date":"2014-08-18","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – AZUR","sous_titre":"N° 20-00166/MCLU/DGUF/DU/SDAPU","date":"2020-09-10","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – BASSAM .ESPOIR","sous_titre":"N° 14-0849/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – BETIGBO ILE DE VITRE PARCELLE A","sous_titre":"N° 20-00213/MCLU/DGUF/DU/SDAPU","date":"2020-11-10","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – BETIGBO ILE DE VITRE PARCELLE B","sous_titre":"N° 20-00218/MCLU/DGUF/DU/SDAPU","date":"2020-11-19","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – BETIGBO ILE DE VITRE PARCELLE c","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CAFOP I","sous_titre":"N° 14-0779/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CAFOP II","sous_titre":"N° 16-0447/ MCLAU/DGUF/DU/SDAF","date":"2016-11-25","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CAFOP RESIDENTIEL","sous_titre":"N° 14-0845/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE AMPATHEBA","sous_titre":"N° 14-0777/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE ANOH GABRIEL","sous_titre":"N° 20-00172/ MCLU/DGUF/DU/SDAPU","date":"2020-09-11","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE BELLE FLEUR","sous_titre":"N° 14-0471/MCLAU/DGUF/DU/SDAF","date":"2014-08-18","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE D.S IMMOBILIER","sous_titre":"N° 14-0778/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE DE LA PAIX","sous_titre":"N° 16-0438/MCLAU/DGUF/DU/SDAF","date":"2016-11-24","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE DES ANGES","sous_titre":"N° 16-0165/ MCLAU/DGUF/DU/SDAF","date":"2016-06-14","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE DES ANGES RAJOUT","sous_titre":"N° 19-00010/MCLU/DGUF/DU/SDAPU","date":"2019-05-16","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE DES ARTISANS","sous_titre":"N° 17-0172/ MCLAU/DGUF/DU/SDAF","date":"2017-01-05","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE ECOVEL-CI","sous_titre":"N° 19-00014/MCLU/DGUF/DU/SDAPU","date":"2019-08-09","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE MED","sous_titre":"N° 14-0469/MCAU/DGUF/DU/SDAF","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE OULADINE","sous_titre":"N° 20-00005/ MCLU/DGUF/DU/SDAPU","date":"2020-01-08","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE RAGGI ANNE-MARIE","sous_titre":"N° 14-0847/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – CITE SIRIMA I","sous_titre":"N° 16-0361/ MCLAU/DGUF/DU/SDAF","date":"2016-11-07","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – DIELIMAR","sous_titre":"N° 16-0020/ MCLAU/DGUF/DU/SDAF","date":"2016-03-03","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – ECHENE","sous_titre":"N° 17-0142/ MCLAU/DGUF/DU/SDAF","date":"2017-01-04","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – EZEBENIE","sous_titre":"N° 20-00023/ MCLU/DGUF/DU/SDAPU","date":"2020-01-22","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – FRANCE RESIDENTIEL","sous_titre":"N° 14-0012/MCLAU/DGUF/DU/SDAF","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – IMPERIAL CONGO","sous_titre":"N° 14-0857/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – IMPERIAL I","sous_titre":"N° 14-0769/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – IMPERIAL III","sous_titre":"N° 14-0775/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – IMPERIAL ODDOS","sous_titre":"N° 14-0859/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – IMPERIAL STADE","sous_titre":"N° 14-0858/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – LAKITE","sous_titre":"N° 16-0311/MCLAU/DGUF/DU/SDAF","date":"2016-09-22","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – LES PERLES DU CANAL","sous_titre":"N° 20-00178/MCLU/DGUF/DU/SDAPU","date":"2020-09-10","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – MAURIADIAYE","sous_titre":"N° 16-0577/ MCLAU/DGUF/DU/SDAF","date":"2016-12-28","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – MOCKEY-VILLE","sous_titre":"N° 0632/MLCVE/DCV/SDA Du 22/06/1998","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – MOCKEY-VILLE COMPLEMENTAIRE","sous_titre":"N° 0008/MCUH/DU/SDAF","date":"2006-12-21","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – MOCKEY-VILLE EXTENSION","sous_titre":"N° 0009/MCUH/DU/SDAF","date":"0200-12-21","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – MONDOUKOU VILLAGE","sous_titre":"N° 19-00068/ MCLU/DGUF/DU/SDAPU","date":"2019-12-18","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – MOOSSOU EXTENSION NORD","sous_titre":"N° 16-0334/ MCLAU/DGUF/DU/SDAF","date":"2016-11-04","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – N’ZIMAKRO VILLAGE","sous_titre":"N° 19-00016/ MCLU/DGUF/DU/SDAPU","date":"2019-08-09","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – OCEAN CANAL","sous_titre":"N° 19-00018/ MCLU/DGUF/DU/SDAPU","date":"2019-08-09","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – VILLAGE ARTISANAL","sous_titre":"N° 03223/MCU/DU/SDAF/SL","date":"2001-12-11","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – VITRE II  RESIDENTIEL","sous_titre":"N° 22-00045/MCLU/DGUF/DU/SDAPU","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – YAKASSE","direction":"DR Grand-Bassam","statut":"hors listes DC","localite":"Grand-Bassam"},{"titre":"Arrêté – YAKASSE CITE ESPOIR","sous_titre":"N° 20-00167/MCLU/DGUF/DU/SDAPU","date":"2020-09-10","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – YAKASSE EXTENSION","sous_titre":"N° 19-00039/MCLU/DGUF/DU/SDAPU","date":"2019-10-07","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – YAKASSE N’ZIMANKRO 1ère   TRANCHE","sous_titre":"N° 20-00066/ MCLU/DGUF/DU/SDAPU","date":"2020-05-14","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – YAKASSE N’ZIMANKRO 2ème   TRANCHE","sous_titre":"N° 20-00088/ MCLU/DGUF/DU/SDAPU","date":"2020-06-03","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"},{"titre":"Arrêté – YAKASSE RESIDENTIEL","sous_titre":"N° 14-0852/MCLAU/DGUF/DU/SDAF","date":"2014-09-26","direction":"DR Grand-Bassam","statut":"approuvé","localite":"Grand-Bassam"}],"word":[{"titre":"Note méthodologique","fichier":"data/bibliotheque/secteur/word/note_methodologique.docx","taille":61,"date":"2025-03-07"},{"titre":"Compte rendu de transmission","fichier":"data/bibliotheque/secteur/word/compte_rendu_de_transmission.docx","taille":61,"date":"2024-09-10"}],"dwg":[{"titre":"Plan masse lotissement (exemple)","fichier":"data/bibliotheque/secteur/dwg/plan_masse_lotissement_exemple.dwg","taille":61,"date":"2026-02-26"},{"titre":"Fond de plan cadastral (exemple)","fichier":"data/bibliotheque/secteur/dwg/fond_de_plan_cadastral_exemple.dwg","taille":61,"date":"2022-04-14"},{"titre":"ALK – plan approuvé","sous_titre":"Fichier ALK.dwg · édité JUIN 2014","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES – plan approuvé","sous_titre":"Fichier CITE DES ANGES.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE DES ANGES RAJOUT – plan approuvé","sous_titre":"Fichier CITE DES ANGES RAJOUT.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE ANOH GABRIEL – plan approuvé","sous_titre":"Fichier CITE ANOH GABRIEL.dwg · Plan topo n° GEOMAB 01 · édité 09 MAI 2017","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE DES ARTISANS – plan approuvé","sous_titre":"Fichier CITE DES ARTISANS.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE AWO – plan en régularisation","sous_titre":"Fichier CITE AWO.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"AZUR – plan approuvé","sous_titre":"Fichier AZUR.dwg · édité 18-02-2020","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE AZUR 2 – plan en régularisation","sous_titre":"Fichier CITE AZUR 2 - 3ha 68a 25ca - BONNEL MARCEL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE BELLE FLEUR – plan approuvé","sous_titre":"Fichier CITE BELLE FLEUR.dwg · Plan topo n° B-56 · édité 23 JUIN 2013","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE A – plan approuvé","sous_titre":"Fichier BETIGBO ... PARCELLE A.dwg · édité 01 JUILLET 2024","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE B – plan approuvé","sous_titre":"Fichier BETIGBO ... PARCELLE B.dwg · édité 21 JUIN 2024","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"BETIGBO ILE DE VITRE PARCELLE c – plan approuvé","sous_titre":"Fichier BETIGBO ... PARCELLE C.dwg · édité 01 JUILLET 2024","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CAFOP 1 EXTENSION – plan en régularisation","sous_titre":"Fichier CAFOP I EXTENSION.dwg · édité 16/01/2013","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CAFOP I – plan approuvé","sous_titre":"Fichier CAFOP I.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CAFOP II – plan approuvé","sous_titre":"Fichier CAFOP II.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CAFOP RESIDENTIEL – plan approuvé","sous_titre":"Fichier CAFOP RESIDENTIEL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE D.S IMMOBILIER – plan approuvé","sous_titre":"Fichier CITE DS IMMOBILIER.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"DOCTEUR OBROU AGBADA – plan en régularisation","sous_titre":"Fichier OBROU AGBADA.dwg · édité 05-08-2026","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"ECHENE – plan approuvé","sous_titre":"Fichier ECHENE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"ECHENE EXTENSION – plan en régularisation","sous_titre":"Fichier ECHENE EXTENSION.dwg · édité 25/11/2024","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE ECOVEL-CI – plan approuvé","sous_titre":"Fichier ECOVEL-CI.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"None – plan approuvé","sous_titre":"Fichier BASSAM ESPOIR 2.dwg · édité 18-09-2015","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"None – plan approuvé","sous_titre":"Fichier BASSAM ESPOIR.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"EZEBENIE – plan approuvé","sous_titre":"Fichier EZE BENIE.dwg · édité 07-10-2019","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"FRANCE RESIDENTIEL – plan approuvé","sous_titre":"Fichier FRANCE RESIDENTIEL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"GBAMELE – plan en régularisation","sous_titre":"Fichier GBAMELE (1).dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"GENERATION BLOUSSOUE – plan en régularisation","sous_titre":"Fichier BLOUSSOUE.dwgMOD15.dwg · édité 05/07/2013","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"IMPERIAL CONGO – plan approuvé","sous_titre":"Fichier IMPERIAL CONGO.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"IMPERIAL I – plan approuvé","sous_titre":"Fichier IMPERIAL 1.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"IMPERIAL II – plan approuvé","sous_titre":"Fichier IMPERIAL 2.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"IMPERIAL III – plan approuvé","sous_titre":"Fichier IMPERIAL 3.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"IMPERIAL ODDOS – plan approuvé","sous_titre":"Fichier IMPERIAL ODDOS.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"IMPERIAL STADE – plan approuvé","sous_titre":"Fichier IMPERIAL STADE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE JERUSALEM – plan en régularisation","sous_titre":"Fichier JERUSALEM_AZURETTI - PLAN DE MORCELLEMENT 2025.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"KONNEY JONAS – plan en régularisation","sous_titre":"Fichier KONNEY  JONAS 18HECT .dwg · édité 15-01-2025","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"KOUAME KONAN 39 ha – plan approuvé","sous_titre":"Fichier KOUAME KONAN.dwg · Plan topo n° B-55 · édité 21 MAI 2015","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE LAGUNAIRE – plan approuvé","sous_titre":"Fichier CITE LAGUNAIRE.dwg · Plan topo n° B-53 · édité 18 JUIN 2013","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LAKITE – plan approuvé","sous_titre":"Fichier LAKITE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LOROUGNON KSY SARL 1 – plan en régularisation","sous_titre":"Fichier LOROUGNON SCI 5HECT .dwg · édité 19-12-2021","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LOROUGNON KSY SARL 2 – plan en régularisation","sous_titre":"Fichier LOROUGNON KSY 4HECT .dwg · édité 15-01-2025","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MAURIADIAYE – plan approuvé","sous_titre":"Fichier MAURIDIAYE.dwg · édité 07/11/2016","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE MED – plan approuvé","sous_titre":"Fichier CITE MED.dwg · Plan topo n° B-44 · édité 29 MAI 2013","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE MED COMPLEMENTAIRE – plan en régularisation","sous_titre":"Fichier CITE MED COMPLEMENTAIRE .dwg · édité 19-10-2023","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE – plan approuvé","sous_titre":"Fichier MOCKEY VILLE.dwg · Plan topo n° MV-01 · édité 30 AVRIL 2014","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE COMPLEMENTAIRE – plan approuvé","sous_titre":"Fichier MOCKEY VILLE COMPLEMENTAIRE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE COMPLEMENTAIRE – plan en régularisation","sous_titre":"Fichier MOCKEY-VIILE COMPLEMENTAIRECADASTRE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE EXTENSION – plan approuvé","sous_titre":"Fichier MOCKEY VILLE EXTENSION.dwg · Plan topo n° MV-02 · édité 30 AVRIL 2014","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MOCKEY-VILLE EXTENSION – plan en régularisation","sous_titre":"Fichier PLAN POUR ARRETE MODIFICATIF MOCKEY VILLE EXT-A3-ECHELLE 1-5000.dwg · édité 11/11/2022","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MONDOUKOU AGBEDE – plan en régularisation","sous_titre":"Fichier MODOUKOU ABEDE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MONDOUKOU EBOI – plan en régularisation","sous_titre":"Fichier EBOI.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MONDOUKOU OLK CONSTRUCTION – plan en régularisation","sous_titre":"Fichier MODOUKOU OKL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MONDOUKOU VILLAGE – plan approuvé","sous_titre":"Fichier MONDOUKOU VILLAGE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MONDOUKOU VILLAGE EXTENSION – plan en régularisation","sous_titre":"Fichier MONDOUKOU-15HA-KOUAME_FELIX.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"MOOSSOU EXTENSION NORD – plan approuvé","sous_titre":"Fichier MOOSSOU EXTENSION NORD.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"N’ZIMAKRO VILLAGE – plan approuvé","sous_titre":"Fichier N'ZIMAKRO VILLAGE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE N’ZIMANKRO 1ère   TRANCHE – plan approuvé","sous_titre":"Fichier N'ZIMANKRO 1er TRANCHE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE N’ZIMANKRO 2ème   TRANCHE – plan approuvé","sous_titre":"Fichier N'ZIMANKRO 2ème TRANCHE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE N’ZIMANKRO 3ème   TRANCHE – plan approuvé","sous_titre":"Fichier N'ZIMANKRO 3ème TRANCHE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"OCEAN CANAL – plan approuvé","sous_titre":"Fichier OCEAN CANAL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"OCEAN CANAL EXTENSON – plan en régularisation","sous_titre":"Fichier OCEAN CANAL EXTENSION.dwg · édité 25/11/2024","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE OULADINE – plan approuvé","sous_titre":"Fichier CITE OULADINE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE DE LA PAIX – plan approuvé","sous_titre":"Fichier CITE DE LA PAIX COMPLET.dwg · édité 20 JUIN 2014","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE DES PECHEURS – plan en régularisation","sous_titre":"Fichier CITE DES PECHEURS 3ha 08a 12ca.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LES PERLES DU CANAL – plan approuvé","sous_titre":"Fichier LES PERLES DU CANAL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LES PERLES DU CANAL EXTENSION 1 – plan en régularisation","sous_titre":"Fichier PERLE DU CANAL EXTENSION 1.dwg · édité 13 AVRIL 2026","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LES PERLES DU CANAL EXTENSION 2 – plan en régularisation","sous_titre":"Fichier PERLE DU CANAL EXTENSION 2.dwg · édité 23 AVRIL 2026","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"LES PERLES DU CANAL EXTENSION 3 – plan en régularisation","sous_titre":"Fichier PERLE DU CANAL EXTENSON 3.dwg · édité 13 AVRIL 2026","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"CITE RAGGI ANNE-MARIE – plan approuvé","sous_titre":"Fichier RAGGI ANNE MARIE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"VENISE – plan approuvé","sous_titre":"Fichier VENISE.dwg · édité 01-12-2015","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"VILLAGE ARTISANAL – plan approuvé","sous_titre":"Fichier VILLAGE ARTISANAL.dwg · Plan topo n° VA-01 · édité 30 AVRIL 2014","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"VITRE II  RESIDENTIEL – plan approuvé","sous_titre":"Fichier VITRE II RESIDENTIEL.dwg · Plan topo n° B-67 · édité 03 MAI 2022","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"VITRE II RESIDENTIEL REGUL – plan en régularisation","sous_titre":"Fichier VITRE II REGUL GBADOU 42 HA.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YACE VILLE – plan en régularisation","sous_titre":"Fichier YACEVILLE.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE 1 – plan en régularisation","sous_titre":"Fichier YAKASSE 1 NEW WGS84-1.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE EXTENSION – plan approuvé","sous_titre":"Fichier YAKASSE EXTENSION.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE RESIDENTIEL – plan approuvé","sous_titre":"Fichier YAKASSE RESIDENTIEL.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"YAKASSE RESIDENTIEL EXTENSION – plan en régularisation","sous_titre":"Fichier yakasse residentiel EXT.dxf","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"ZEA GOLDEN FUTURE CITY – plan en régularisation","sous_titre":"Fichier ZEA GROUPE.dwg · Plan topo n° 25-00376 (n° du géomètre CYG-E) · édité 03-02-2025","direction":"DR Grand-Bassam","localite":"Grand-Bassam"},{"titre":"COMITE VILLAGE ARTISANAL EXTENSION – plan en régularisation","sous_titre":"Fichier artisanal extension 1ha.dwg","direction":"DR Grand-Bassam","localite":"Grand-Bassam"}],"excel":[{"titre":"État des lotissements de Grand-Bassam (110 lotissements)","fichier":"data/bibliotheque/secteur/excel/ETAT_LOTISSEMENTS_GRAND_BASSAM.xlsx","taille":61368,"date":"2026-11-27","direction":"DR Grand-Bassam","localite":"Grand-Bassam"}],"sig":[{"titre":"Assemblage des plans de Grand-Bassam (GeoPackage)","sous_titre":"Plans DTC, DMISSA, Direction MULCV et scans vectorisés ; 87 polygonales de lotissements · EPSG:32630","date":"2026-11-27","direction":"DR Grand-Bassam","localite":"Grand-Bassam"}]}}}
+{
+ "dtc": {
+  "physique": {
+   "documents": [],
+   "cartes": []
+  },
+  "numerique": {
+   "pdf": [],
+   "word": [],
+   "dwg": [
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-03-04",
+     "taille": 6093609,
+     "titre": "BETIGBO PARCELLE A – plan DTC",
+     "sous_titre": "Fichier BETIGBO PARCELLE A.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-03-04",
+     "taille": 2570153,
+     "titre": "BETIGBO PARCELLE B – plan DTC",
+     "sous_titre": "Fichier BETIGBO PARCELLE B.dxf",
+     "fichier": "data/bibliotheque/dtc/dwg/BETIGBO_PARCELLE_B.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-06-25",
+     "taille": 11717369,
+     "titre": "BETIGBO PARCELLE C – plan DTC",
+     "sous_titre": "Fichier BETIGBO PARCELLE C.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-07-30",
+     "taille": 4191484,
+     "titre": "CITE DE LA PAIX DEFINITIF – plan DTC",
+     "sous_titre": "Fichier CITE DE LA PAIX DEFINITIF.dxf",
+     "fichier": "data/bibliotheque/dtc/dwg/CITE_DE_LA_PAIX_DEFINITIF.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-07-30",
+     "taille": 1745814,
+     "titre": "CITE DES ANGES EXTENSION – plan DTC",
+     "sous_titre": "Fichier CITE DES ANGES EXTENSION.dxf",
+     "fichier": "data/bibliotheque/dtc/dwg/CITE_DES_ANGES_EXTENSION.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-01-28",
+     "taille": 729048,
+     "titre": "CITE LAGUNAIRE_02_05_2024 NOUV – plan DTC",
+     "sous_titre": "Fichier CITE LAGUNAIRE_02_05_2024 NOUV.dwg",
+     "fichier": "data/bibliotheque/dtc/dwg/CITE_LAGUNAIRE_02_05_2024_NOUV.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-07-30",
+     "taille": 4022791,
+     "titre": "CITE MEDWGS84_UTM30240120251 – plan DTC",
+     "sous_titre": "Fichier CITE MEDWGS84_UTM30240120251.dxf",
+     "fichier": "data/bibliotheque/dtc/dwg/CITE_MEDWGS84_UTM30240120251.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-07-30",
+     "taille": 2535511,
+     "titre": "Cite_samandjè1 – plan DTC",
+     "sous_titre": "Fichier Cite_samandjè1.dxf",
+     "fichier": "data/bibliotheque/dtc/dwg/Cite_samandje1.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2010-05-11",
+     "taille": 255157,
+     "titre": "MOCKEY-VILLE EXTENSION2 – plan DTC",
+     "sous_titre": "Fichier MOCKEY-VILLE EXTENSION2.dwg",
+     "fichier": "data/bibliotheque/dtc/dwg/MOCKEY-VILLE_EXTENSION2.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-06-18",
+     "taille": 2032802,
+     "titre": "PAA1 – plan DTC",
+     "sous_titre": "Fichier PAA1.dwg",
+     "fichier": "data/bibliotheque/dtc/dwg/PAA1.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-02-24",
+     "taille": 478175,
+     "titre": "PAIX ET JOIE29012026 – plan DTC",
+     "sous_titre": "Fichier PAIX ET JOIE29012026.dwg",
+     "fichier": "data/bibliotheque/dtc/dwg/PAIX_ET_JOIE29012026.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-07-30",
+     "taille": 3004450,
+     "titre": "venise – plan DTC",
+     "sous_titre": "Fichier venise.dxf",
+     "fichier": "data/bibliotheque/dtc/dwg/venise.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-02-10",
+     "taille": 7840786,
+     "titre": "VITRE II BON – plan DTC",
+     "sous_titre": "Fichier VITRE II BON.dwg"
+    }
+   ],
+   "vecto": [
+    {
+     "titre": "ANGES EXTENSION – vectorisation (lots)",
+     "sous_titre": "684 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT004.geojson",
+     "taille": 147774,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT004",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE A – vectorisation (lots)",
+     "sous_titre": "1828 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT012.geojson",
+     "taille": 391689,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT012",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE c – vectorisation (lots)",
+     "sous_titre": "1480 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT013.geojson",
+     "taille": 316884,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT013",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE SAMANDJE1 – vectorisation (lots)",
+     "sous_titre": "688 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT018.geojson",
+     "taille": 145844,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT018",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "PAA1 – vectorisation (lots)",
+     "sous_titre": "450 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT062.geojson",
+     "taille": 99548,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT062",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "PAIX ET JOIE29012026 – vectorisation (lots)",
+     "sous_titre": "1220 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT064.geojson",
+     "taille": 271712,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT064",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VENISE – vectorisation (lots)",
+     "sous_titre": "803 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT071.geojson",
+     "taille": 177067,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT071",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VITRE II  RESIDENTIEL – vectorisation (lots)",
+     "sous_titre": "2348 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT073.geojson",
+     "taille": 520028,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT073",
+     "lien_txt": "Voir sur la carte"
+    }
+   ]
+  }
+ },
+ "dmissa": {
+  "physique": {
+   "documents": [],
+   "cartes": []
+  },
+  "numerique": {
+   "pdf": [],
+   "word": [],
+   "dwg": [],
+   "sig": [
+    {
+     "titre": "Assemblage de la commune de Grand-Bassam (Shapefile)",
+     "sous_titre": "ASSEMBLAGE_COMMUNE_GRAND-BASSAM · plans scannés vectorisés, reliés par code-barre",
+     "localite": "Grand-Bassam"
+    }
+   ],
+   "excel": [
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-25",
+     "taille": 13794,
+     "titre": "DMISSA",
+     "sous_titre": "Fichier DMISSA.xlsx",
+     "fichier": "data/bibliotheque/dmissa/excel/DMISSA.xlsx"
+    }
+   ],
+   "vecto": [
+    {
+     "titre": "BASSAM .ESPOIR – vectorisation (lots)",
+     "sous_titre": "1050 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT025.geojson",
+     "taille": 232578,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT025",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CAFOP I – vectorisation (lots)",
+     "sous_titre": "380 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT015.geojson",
+     "taille": 107402,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT015",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CAFOP II – vectorisation (lots)",
+     "sous_titre": "2602 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT016.geojson",
+     "taille": 570167,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT016",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CAFOP RESIDENTIEL – vectorisation (lots)",
+     "sous_titre": "173 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT017.geojson",
+     "taille": 37521,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT017",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE AMPATHEBA – vectorisation (lots)",
+     "sous_titre": "9 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB002.geojson",
+     "taille": 2055,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB002",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DES ANGES – vectorisation (lots)",
+     "sous_titre": "932 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT003.geojson",
+     "taille": 203900,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT003",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE ECOVEL-CI – vectorisation (lots)",
+     "sous_titre": "1990 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT024.geojson",
+     "taille": 450368,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT024",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE LAGUNAIRE – vectorisation (lots)",
+     "sous_titre": "1327 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT039.geojson",
+     "taille": 294277,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT039",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE MED – vectorisation (lots)",
+     "sous_titre": "1257 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT044.geojson",
+     "taille": 287373,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT044",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE OULADINE – vectorisation (lots)",
+     "sous_titre": "312 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT061.geojson",
+     "taille": 70255,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT061",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE SIRIMA II ET III – vectorisation (lots)",
+     "sous_titre": "781 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB092.geojson",
+     "taille": 186172,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB092",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "FRANCE RESIDENTIEL – vectorisation (lots)",
+     "sous_titre": "82 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT027.geojson",
+     "taille": 23024,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT027",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "IMPERIAL CONGO – vectorisation (lots)",
+     "sous_titre": "538 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT030.geojson",
+     "taille": 120742,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT030",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "IMPERIAL I – vectorisation (lots)",
+     "sous_titre": "387 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT031.geojson",
+     "taille": 111411,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT031",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "IMPERIAL III – vectorisation (lots)",
+     "sous_titre": "525 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT033.geojson",
+     "taille": 113368,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT033",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "IMPERIAL STADE – vectorisation (lots)",
+     "sous_titre": "252 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT035.geojson",
+     "taille": 59470,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT035",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "LAKITE – vectorisation (lots)",
+     "sous_titre": "2828 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT040.geojson",
+     "taille": 644675,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT040",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "LES PERLES DU CANAL – vectorisation (lots)",
+     "sous_titre": "333 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT066.geojson",
+     "taille": 80924,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT066",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MOCKEY-VILLE – vectorisation (lots)",
+     "sous_titre": "1103 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT046.geojson",
+     "taille": 256679,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT046",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MOCKEY-VILLE COMPLEMENTAIRE – vectorisation (lots)",
+     "sous_titre": "129 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT047.geojson",
+     "taille": 62959,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT047",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MOCKEY-VILLE EXTENSION – vectorisation (lots)",
+     "sous_titre": "695 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT048.geojson",
+     "taille": 168854,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT048",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "N’ZIMAKRO VILLAGE – vectorisation (lots)",
+     "sous_titre": "513 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT055.geojson",
+     "taille": 173086,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT055",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "ODDOS – vectorisation (lots)",
+     "sous_titre": "133 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB075.geojson",
+     "taille": 32411,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB075",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "OPERATION TEBC CIAT BASSAM – vectorisation (lots)",
+     "sous_titre": "218 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB093.geojson",
+     "taille": 46887,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB093",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN – vectorisation (lots)",
+     "sous_titre": "2208 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB089.geojson",
+     "taille": 530306,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB089",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VILLAGE ARTISANAL – vectorisation (lots)",
+     "sous_titre": "69 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT072.geojson",
+     "taille": 15640,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT072",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VITRE 2 – vectorisation (lots)",
+     "sous_titre": "84 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB097.geojson",
+     "taille": 21578,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB097",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VITRE I – vectorisation (lots)",
+     "sous_titre": "194 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB098.geojson",
+     "taille": 46473,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB098",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VITRE I-YAKASSE – vectorisation (lots)",
+     "sous_titre": "173 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB100.geojson",
+     "taille": 40410,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB100",
+     "lien_txt": "Voir sur la carte"
+    }
+   ]
+  }
+ },
+ "dudu": {
+  "physique": {
+   "documents": [],
+   "cartes": [
+    {
+     "titre": "AZUR",
+     "reference": "a86-00000660",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "BASSAM CITE BELLE-FLEUR",
+     "reference": "a86-00001088",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "BASSAM ESPOIR",
+     "reference": "a86-00000902",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "BASSAM LAGUNAIRE",
+     "reference": "a86-00001569",
+     "annee": "NULL",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE  PARCELLE B",
+     "reference": "a86-00000551",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE A",
+     "reference": "a86-00000611",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE C",
+     "reference": "a86-00000610",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE ANOH GABRIEL",
+     "reference": "a86-00000349",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE ARC EN CIEL",
+     "reference": "a86-00001308",
+     "annee": "NULL",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE D.S. IMMOBILIER",
+     "reference": "a86-00000360",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DE LA PAIX",
+     "reference": "a86-00000458",
+     "annee": "2016",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DE LA PAIX",
+     "reference": "a86-00000627",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DE LA PAIX 1ère PARTIE",
+     "reference": "a86-00000422",
+     "annee": "2010",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES ANGES",
+     "reference": "a86-00000639",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES ANGES",
+     "reference": "a86-00000670",
+     "annee": "2016",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES ANGES RAJOUT",
+     "reference": "a86-00000697",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES ANGES RAJOUT",
+     "reference": "a86-00000707",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DIELIMAR",
+     "reference": "a86-00000668",
+     "annee": "2018",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE DIELIMAR",
+     "reference": "a86-00000671",
+     "annee": "2016",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE ECOVEL-CI",
+     "reference": "a86-00000470",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE LAGUNAIRE",
+     "reference": "a86-00000582",
+     "annee": "2015",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE LAGUNAIRE",
+     "reference": "a86-00000583",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE MED",
+     "reference": "a86-00000581",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE MED",
+     "reference": "a86-00000903",
+     "annee": "2006",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE OULADINE",
+     "reference": "a86-00000469",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE SIRIMA I",
+     "reference": "a86-00000708",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "CITE SIRIMA II ET III",
+     "reference": "a86-00000669",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "ECHENE",
+     "reference": "a86-00000695",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "EZE BENIE",
+     "reference": "a86-00000730",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "GRAND-BASSAM QUARTIER MOCKEY-VILLE",
+     "reference": "a86-00000142",
+     "annee": "1998",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "GRAND_BASSAM (QUARTIER FRANCE RESIDENTIEL )",
+     "reference": "a86-00000391",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "IMPERIAL 2ème Extension",
+     "reference": "a86-00000727",
+     "annee": "1959",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "KOUAME KONAN 119 ha",
+     "reference": "a86-00000709",
+     "annee": "2016",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "KOUAME KONAN 119 ha  MODIFIE (39 ha ) (COMMUNE DE GRAND-BASSAM )",
+     "reference": "a86-00001135",
+     "annee": "2016",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "Kouamé Konan",
+     "reference": "a86-00001573",
+     "annee": "NULL",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "LAKITE",
+     "reference": "a86-00000636",
+     "annee": "2013",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "LES PERLES DU CANAL",
+     "reference": "a86-00000362",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "LOTISSEMENT ALK",
+     "reference": "a86-00000197",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "LOTISSEMENT CITE ECOVEL-CI VILLAGE YAKASSE (S/P DE GRAND BASSAM)",
+     "reference": "a86-00001133",
+     "annee": "2019",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "MOCKEY-VILLE COMPLEMENTAIRE",
+     "reference": "a86-00000390",
+     "annee": "2006",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "MOCKEY-VILLE EXTENSION",
+     "reference": "a86-00000507",
+     "annee": "NULL",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "MONDOUKOU VILLAGE",
+     "reference": "a86-00000471",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "MONDOUKOU VILLAGE",
+     "reference": "a86-00000624",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "N'ZIMAKRO VILLAGE",
+     "reference": "a86-00000456",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "OCEAN-CANAL",
+     "reference": "a86-00000368",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "OPERATION TEBC BASSAM LAKITE (COMMUNE DE GRAND BASSAM)",
+     "reference": "a86-00001136",
+     "annee": "2016",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "OPERATION TEBC CIAT BASSAM(COMMUNE DE GRAND BASSAM )",
+     "reference": "a86-00001137",
+     "annee": "2016",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN",
+     "reference": "a86-00000584",
+     "annee": "2015",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN (COMMUNE DE GRAND BASSAM)",
+     "reference": "a86-00001138",
+     "annee": "NULL",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "QUARTIER FRANCE RESIDENTIEL",
+     "reference": "a86-00000731",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "VENISE",
+     "reference": "a86-00000637",
+     "annee": "2014",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "VILLAGE ARTISANAL",
+     "reference": "a86-00000421",
+     "annee": "2001",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "VITRE I-YAKASSE",
+     "reference": "a86-00001380",
+     "annee": "NULL",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE  EXTENSION",
+     "reference": "a86-00000693",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE CITE ESPOIR",
+     "reference": "a86-00000457",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE EXTENSION",
+     "reference": "a86-00000692",
+     "annee": "2019",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 1ère TRANCHE",
+     "reference": "a86-00000361",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 2ème TRANCHE",
+     "reference": "a86-00000363",
+     "annee": "2020",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 2ème TRANCHE (COMMUNE DE GRAND BASSAM)",
+     "reference": "a86-00001134",
+     "annee": "2020",
+     "localisation": "Archives DU – scan non retrouvé",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 3ème TRANCHE",
+     "reference": "a86-00000592",
+     "annee": "2021",
+     "localisation": "Archives DU – scanné (TIF)",
+     "localite": "Grand-Bassam"
+    }
+   ]
+  },
+  "numerique": {
+   "pdf": [],
+   "word": [],
+   "dwg": [],
+   "tif": [
+    {
+     "titre": "AZUR – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000660 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT009",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BASSAM CITE BELLE-FLEUR – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00001088 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT011",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BASSAM ESPOIR – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000902 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT025",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE  PARCELLE B – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000551 · croisillons, RMS 0.51 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT001",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE A – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000611 · croisillons, RMS 0.62 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT012",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE C – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000610 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT013",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE ANOH GABRIEL – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000349 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT006",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE D.S. IMMOBILIER – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000360 · croisillons, RMS 0.38 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT020",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DE LA PAIX – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000458 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT063",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DE LA PAIX – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000627 · georef v5 – plan complet",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT063",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DE LA PAIX 1ère PARTIE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000422 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT063",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DES ANGES – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000639 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT003",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DES ANGES – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000670 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT003",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DES ANGES RAJOUT – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000697 · croisillons, RMS 0.61 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT005",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DES ANGES RAJOUT – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000707 · croisillons, RMS 0.81 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT005",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DIELIMAR – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000668 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB026",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DIELIMAR – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000671 · georef v2 – version 2016 (≠ DMISSA 2018)",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB026",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE ECOVEL-CI – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000470 · georef v4 – similitude sur DMISSA, RMS 0,66 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT024",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE LAGUNAIRE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000582 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT039",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE LAGUNAIRE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000583 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT039",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE MED – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000581 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT044",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE MED – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000903 · georef v3 – projet 2006 complément",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT044",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE OULADINE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000469 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT061",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE SIRIMA I – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000708 · georef",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT082",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE SIRIMA II ET III – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000669 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB092",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "ECHENE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000695 · croisillons, RMS 0.16 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT022",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "EZE BENIE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000730 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT026",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "GRAND-BASSAM QUARTIER MOCKEY-VILLE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000142 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT046",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "GRAND_BASSAM (QUARTIER FRANCE RESIDENTIEL ) – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000391 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT027",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "IMPERIAL 2ème Extension – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000727 · georef v2 (croisillons/traits)",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB038",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "KOUAME KONAN 119 ha – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000709 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT038",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "LAKITE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000636 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT040",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "LES PERLES DU CANAL – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000362 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT066",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "LOTISSEMENT ALK – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000197 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT002",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MOCKEY-VILLE COMPLEMENTAIRE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000390 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT047",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MOCKEY-VILLE EXTENSION – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000507 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT048",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MONDOUKOU VILLAGE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000471 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT052",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "MONDOUKOU VILLAGE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000624 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT052",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "N'ZIMAKRO VILLAGE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000456 · croisillons, RMS 1.47 m",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "titre": "OCEAN-CANAL – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000368 · croisillons, RMS 0.83 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT059",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000584 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB089",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "QUARTIER FRANCE RESIDENTIEL – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000731 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT027",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VENISE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000637 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT071",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "VILLAGE ARTISANAL – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000421 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT072",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE  EXTENSION – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000693 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT077",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE CITE ESPOIR – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000457 · georef",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT081",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE EXTENSION – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000692 · traits_vecteur",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT077",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 1ère TRANCHE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000361 · croisillons, RMS 1.48 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT056",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 2ème TRANCHE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000363 · croisillons, RMS 0.92 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT057",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE N'ZIMANKRO 3ème TRANCHE – plan scanné géoréférencé",
+     "sous_titre": "Code-barre a86-00000592 · croisillons, RMS 0.80 m",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT058",
+     "lien_txt": "Voir sur la carte"
+    }
+   ],
+   "vecto": [
+    {
+     "titre": "BETIGBO ILE DE VITRE PARCELLE B – vectorisation (lots)",
+     "sous_titre": "1788 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT001.geojson",
+     "taille": 387901,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT001",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE DE LA PAIX – vectorisation (lots)",
+     "sous_titre": "3837 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT063.geojson",
+     "taille": 845475,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT063",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "CITE SIRIMA I – vectorisation (lots)",
+     "sous_titre": "150 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT082.geojson",
+     "taille": 33434,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT082",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "DIELIMAR – vectorisation (lots)",
+     "sous_titre": "349 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB026.geojson",
+     "taille": 81666,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB026",
+     "lien_txt": "Voir sur la carte"
+    },
+    {
+     "titre": "YAKASSE CITE ESPOIR – vectorisation (lots)",
+     "sous_titre": "52 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT081.geojson",
+     "taille": 11777,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT081",
+     "lien_txt": "Voir sur la carte"
+    }
+   ]
+  }
+ },
+ "secteur": {
+  "physique": {
+   "documents": [
+    {
+     "titre": "Liste des lotissements approuvés de Grand-Bassam",
+     "reference": "DC BASSAM – LISTE",
+     "localisation": "Direction MULCV Grand-Bassam",
+     "direction": "DR Grand-Bassam",
+     "localite": "Grand-Bassam"
+    }
+   ],
+   "cartes": []
+  },
+  "numerique": {
+   "pdf": [
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 689592,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – ALK",
+     "sous_titre": "N° 14-0780/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT002",
+     "fichier": "data/bibliotheque/secteur/pdf/ALK_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 424992,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – AZUR 2020",
+     "sous_titre": "N° 20-00166/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT009",
+     "fichier": "data/bibliotheque/secteur/pdf/AZUR_2020.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 753573,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – BASSAM ESPOIR",
+     "sous_titre": "N° 14-0849/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT025",
+     "fichier": "data/bibliotheque/secteur/pdf/BASSAM_ESPOIR_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 1313953,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – Betigbo parcelle A",
+     "sous_titre": "N° 20-00213/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT012",
+     "fichier": "data/bibliotheque/secteur/pdf/Betigbo_parcelle_A.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 1817786,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – Betigbo parcelle B",
+     "sous_titre": "N° 20-00218/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT001",
+     "fichier": "data/bibliotheque/secteur/pdf/Betigbo_parcelle_B.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-05-28",
+     "taille": 1054405,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – Betigbo parcelle C",
+     "sous_titre": "BETIGBO ILE DE VITRE PARCELLE c",
+     "lotissement": "LT013",
+     "fichier": "data/bibliotheque/secteur/pdf/Betigbo_parcelle_C.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 719009,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CAFOP I",
+     "sous_titre": "N° 14-0779/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT015",
+     "fichier": "data/bibliotheque/secteur/pdf/CAFOP_I.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 1036565,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CAFOP II",
+     "sous_titre": "N° 16-0447/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT016",
+     "fichier": "data/bibliotheque/secteur/pdf/CAFOP_II_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 809388,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CAFOP RÉSIDENTIEL 2014",
+     "sous_titre": "N° 14-0845/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT017",
+     "fichier": "data/bibliotheque/secteur/pdf/CAFOP_RESIDENTIEL_2014.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 703041,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE AMPATHE BA",
+     "sous_titre": "N° 14-0777/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "GB002",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_AMPATHE_BA_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 574217,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE ANOH GABRIEL 2020",
+     "sous_titre": "N° 20-00172/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT006",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_ANOH_GABRIEL_2020.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 768614,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE BELLE  FLEUR",
+     "sous_titre": "N° 14-0471/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT011",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_BELLE_FLEUR_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 714544,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE D.S IMMOBILIER",
+     "sous_titre": "N° 14-0778/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT020",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_D.S_IMMOBILIER_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 1079509,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – cite de la paix",
+     "sous_titre": "N° 16-0438/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT063",
+     "fichier": "data/bibliotheque/secteur/pdf/cite_de_la_paix_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 976671,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE DES ANGES",
+     "sous_titre": "N° 16-0165/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT003",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_DES_ANGES_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 724694,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE DES ANGES RAJOUT",
+     "sous_titre": "N° 19-00010/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT005",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_DES_ANGES_RAJOUT_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 839982,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE DES ARTISANS",
+     "sous_titre": "N° 17-0172/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT007",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_DES_ARTISANS_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 670113,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE ECOVEL(2019)",
+     "sous_titre": "N° 19-00014/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT024",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_ECOVEL_2019_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 1189990,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE MED",
+     "sous_titre": "N° 14-0469/MCAU/DGUF/DU/SDAF",
+     "lotissement": "LT044",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_MED_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 490721,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE OULADINE",
+     "sous_titre": "N° 20-00005/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT061",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_OULADINE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 693109,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE RAGGI ANNE-MARIE",
+     "sous_titre": "N° 14-0847/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT070",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_RAGGI_ANNE-MARIE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 785621,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – CITE SIRIMA I",
+     "sous_titre": "N° 16-0361/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT082",
+     "fichier": "data/bibliotheque/secteur/pdf/CITE_SIRIMA_I_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 772388,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – DIELIMAR",
+     "sous_titre": "N° 16-0020/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "GB026",
+     "fichier": "data/bibliotheque/secteur/pdf/DIELIMAR_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 1166654,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – ECHENE",
+     "sous_titre": "N° 17-0142/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT022",
+     "fichier": "data/bibliotheque/secteur/pdf/ECHENE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 490808,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – EZE BENIE",
+     "sous_titre": "N° 20-00023/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT026",
+     "fichier": "data/bibliotheque/secteur/pdf/EZE_BENIE.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 896642,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – FRANCE Résidentiel",
+     "sous_titre": "N° 14-0012/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT027",
+     "fichier": "data/bibliotheque/secteur/pdf/FRANCE_Residentiel.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 632567,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – IMPERIAL  ODDOS",
+     "sous_titre": "N° 14-0859/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT034",
+     "fichier": "data/bibliotheque/secteur/pdf/IMPERIAL_ODDOS_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 917463,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – IMPERIAL CONGO",
+     "sous_titre": "N° 14-0857/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT030",
+     "fichier": "data/bibliotheque/secteur/pdf/IMPERIAL_CONGO_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 891132,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – IMPERIAL I",
+     "sous_titre": "N° 14-0769/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT031",
+     "fichier": "data/bibliotheque/secteur/pdf/IMPERIAL_I.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 730018,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – IMPERIAL III",
+     "sous_titre": "N° 14-0775/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT033",
+     "fichier": "data/bibliotheque/secteur/pdf/IMPERIAL_III_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 783246,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – IMPERIAL STADE",
+     "sous_titre": "N° 14-0858/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT035",
+     "fichier": "data/bibliotheque/secteur/pdf/IMPERIAL_STADE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 669638,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – LAKITE 2016",
+     "sous_titre": "N° 16-0311/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT040",
+     "fichier": "data/bibliotheque/secteur/pdf/LAKITE_2016.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 540214,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – LES PERLES CANAL",
+     "sous_titre": "N° 20-00178/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT066",
+     "fichier": "data/bibliotheque/secteur/pdf/LES_PERLES_CANAL_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 636953,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – MAURIADIAYE",
+     "sous_titre": "N° 16-0577/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT043",
+     "fichier": "data/bibliotheque/secteur/pdf/MAURIADIAYE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 554751,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – MOCKEY-VIllE",
+     "sous_titre": "N° 0632/MLCVE/DCV/SDA Du 22/06/1998",
+     "lotissement": "LT046",
+     "fichier": "data/bibliotheque/secteur/pdf/MOCKEY-VIllE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 558558,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – MOCKEY-VIllE COMPLÉMENTAIRES ( famille ZALASSE)",
+     "sous_titre": "N° 0008/MCUH/DU/SDAF",
+     "lotissement": "LT047",
+     "fichier": "data/bibliotheque/secteur/pdf/MOCKEY-VIllE_COMPLEMENTAIRES_famille_ZALASSE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 585627,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – MOCKEY-VIllE EXTENSION",
+     "sous_titre": "N° 0009/MCUH/DU/SDAF",
+     "lotissement": "LT048",
+     "fichier": "data/bibliotheque/secteur/pdf/MOCKEY-VIllE_EXTENSION.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 597567,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – Mondoukou Village",
+     "sous_titre": "N° 19-00068/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT052",
+     "fichier": "data/bibliotheque/secteur/pdf/Mondoukou_Village_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 829093,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – MOSSOU EXTENSION NORD",
+     "sous_titre": "N° 16-0334/ MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT054",
+     "fichier": "data/bibliotheque/secteur/pdf/MOSSOU_EXTENSION_NORD.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 640170,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – N'ZIMAKRO",
+     "sous_titre": "Fichier N'ZIMAKRO.pdf",
+     "fichier": "data/bibliotheque/secteur/pdf/N_ZIMAKRO.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 839025,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – OCÉAN CANAL",
+     "sous_titre": "N° 19-00018/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT059",
+     "fichier": "data/bibliotheque/secteur/pdf/OCEAN_CANAL_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 494097,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – QUARTIER YAKASSE",
+     "sous_titre": "YAKASSE",
+     "lotissement": "GB104",
+     "fichier": "data/bibliotheque/secteur/pdf/QUARTIER_YAKASSE_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 636656,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – VILLAGE ARTISANAL",
+     "sous_titre": "N° 03223/MCU/DU/SDAF/SL",
+     "lotissement": "LT072",
+     "fichier": "data/bibliotheque/secteur/pdf/VILLAGE_ARTISANAL_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 635698,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – Vitre II Residentiel",
+     "sous_titre": "N° 22-00045/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT073",
+     "fichier": "data/bibliotheque/secteur/pdf/Vitre_II_Residentiel_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 444790,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – yakasse cite espoir",
+     "sous_titre": "N° 20-00167/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT081",
+     "fichier": "data/bibliotheque/secteur/pdf/yakasse_cite_espoir_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 753271,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – YAKASSE EXTENSION",
+     "sous_titre": "N° 19-00039/MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT077",
+     "fichier": "data/bibliotheque/secteur/pdf/YAKASSE_EXTENSION_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 484774,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – YAKASSE N'ZIMANKRO 1ère Tranche",
+     "sous_titre": "N° 20-00066/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT056",
+     "fichier": "data/bibliotheque/secteur/pdf/YAKASSE_N_ZIMANKRO_1ere_Tranche_.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 588678,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – YAKASSE N'ZIMANKRO 2 émé Tranche",
+     "sous_titre": "N° 20-00088/ MCLU/DGUF/DU/SDAPU",
+     "lotissement": "LT057",
+     "fichier": "data/bibliotheque/secteur/pdf/YAKASSE_N_ZIMANKRO_2_eme_Tranche.pdf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-04",
+     "taille": 838084,
+     "direction": "DR Grand-Bassam",
+     "titre": "Arrêté – YAKASSE RÉSIDENTIEL",
+     "sous_titre": "N° 14-0852/MCLAU/DGUF/DU/SDAF",
+     "lotissement": "LT078",
+     "fichier": "data/bibliotheque/secteur/pdf/YAKASSE_RESIDENTIEL_.pdf"
+    }
+   ],
+   "word": [
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-02",
+     "taille": 27741,
+     "direction": "DR Grand-Bassam",
+     "titre": "1.LISTE DES LOTISSEMENTS  APPROUVES",
+     "sous_titre": "Fichier 1.LISTE DES LOTISSEMENTS  APPROUVES.docx",
+     "fichier": "data/bibliotheque/secteur/word/1.LISTE_DES_LOTISSEMENTS_APPROUVES.docx"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-18",
+     "taille": 40283,
+     "direction": "DR Grand-Bassam",
+     "titre": "1.liste des lotissements a regulariser GUF",
+     "sous_titre": "Fichier 1.liste des lotissements a regulariser GUF.docx",
+     "fichier": "data/bibliotheque/secteur/word/1.liste_des_lotissements_a_regulariser_GUF.docx"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-02",
+     "direction": "DR Grand-Bassam",
+     "titre": "Liste des dossiers d'ACD signés et transmis à la Conservation foncière",
+     "sous_titre": "Fichier Word · données nominatives, non publié en ligne"
+    }
+   ],
+   "dwg": [
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-07-08",
+     "taille": 296039,
+     "direction": "DR Grand-Bassam",
+     "titre": "ALK – plan approuvé",
+     "sous_titre": "Fichier ALK.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/ALK.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 165235,
+     "direction": "DR Grand-Bassam",
+     "titre": "artisanal extension 1ha – plan en régularisation",
+     "sous_titre": "Fichier artisanal extension 1ha.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/artisanal_extension_1ha.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2023-08-02",
+     "taille": 223741,
+     "direction": "DR Grand-Bassam",
+     "titre": "AZUR – plan approuvé",
+     "sous_titre": "Fichier AZUR.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/AZUR.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2017-03-01",
+     "taille": 1457503,
+     "direction": "DR Grand-Bassam",
+     "titre": "BASSAM ESPOIR 2 – plan approuvé",
+     "sous_titre": "Fichier BASSAM ESPOIR 2.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/BASSAM_ESPOIR_2.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 24100975,
+     "direction": "DR Grand-Bassam",
+     "titre": "BASSAM ESPOIR – plan approuvé",
+     "sous_titre": "Fichier BASSAM ESPOIR.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-05",
+     "taille": 1419200,
+     "direction": "DR Grand-Bassam",
+     "titre": "BETIGBO ... PARCELLE A – plan approuvé",
+     "sous_titre": "Fichier BETIGBO ... PARCELLE A.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/BETIGBO_..._PARCELLE_A.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-05",
+     "taille": 1328928,
+     "direction": "DR Grand-Bassam",
+     "titre": "BETIGBO ... PARCELLE B – plan approuvé",
+     "sous_titre": "Fichier BETIGBO ... PARCELLE B.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/BETIGBO_..._PARCELLE_B.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-10",
+     "taille": 1599961,
+     "direction": "DR Grand-Bassam",
+     "titre": "BETIGBO ... PARCELLE C – plan approuvé",
+     "sous_titre": "Fichier BETIGBO ... PARCELLE C.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/BETIGBO_..._PARCELLE_C.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-08-01",
+     "taille": 413818,
+     "direction": "DR Grand-Bassam",
+     "titre": "BLOUSSOUE.dwgMOD15 – plan en régularisation",
+     "sous_titre": "Fichier BLOUSSOUE.dwgMOD15.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/BLOUSSOUE.dwgMOD15.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 139298,
+     "direction": "DR Grand-Bassam",
+     "titre": "CAFOP I EXTENSION – plan en régularisation",
+     "sous_titre": "Fichier CAFOP I EXTENSION.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CAFOP_I_EXTENSION.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 14578989,
+     "direction": "DR Grand-Bassam",
+     "titre": "CAFOP I – plan approuvé",
+     "sous_titre": "Fichier CAFOP I.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2017-07-21",
+     "taille": 23831342,
+     "direction": "DR Grand-Bassam",
+     "titre": "CAFOP II – plan approuvé",
+     "sous_titre": "Fichier CAFOP II.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2016-05-03",
+     "taille": 23994898,
+     "direction": "DR Grand-Bassam",
+     "titre": "CAFOP RESIDENTIEL – plan approuvé",
+     "sous_titre": "Fichier CAFOP RESIDENTIEL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-12-03",
+     "taille": 120288,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE ANOH GABRIEL – plan approuvé",
+     "sous_titre": "Fichier CITE ANOH GABRIEL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_ANOH_GABRIEL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 330727,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE AWO – plan en régularisation",
+     "sous_titre": "Fichier CITE AWO.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_AWO.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 40779,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE AZUR 2 - 3ha 68a 25ca - BONNEL MARCEL – plan en régularisation",
+     "sous_titre": "Fichier CITE AZUR 2 - 3ha 68a 25ca - BONNEL MARCEL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_AZUR_2_-_3ha_68a_25ca_-_BONNEL_MARCEL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2023-10-25",
+     "taille": 444962,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE BELLE FLEUR – plan approuvé",
+     "sous_titre": "Fichier CITE BELLE FLEUR.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_BELLE_FLEUR.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2017-06-16",
+     "taille": 3530941,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE DE LA PAIX COMPLET – plan approuvé",
+     "sous_titre": "Fichier CITE DE LA PAIX COMPLET.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_DE_LA_PAIX_COMPLET.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-11-27",
+     "taille": 25950941,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE DES ANGES RAJOUT – plan approuvé",
+     "sous_titre": "Fichier CITE DES ANGES RAJOUT.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2018-05-14",
+     "taille": 4289927,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE DES ANGES – plan approuvé",
+     "sous_titre": "Fichier CITE DES ANGES.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_DES_ANGES.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2021-04-23",
+     "taille": 43121158,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE DES ARTISANS – plan approuvé",
+     "sous_titre": "Fichier CITE DES ARTISANS.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-05-29",
+     "taille": 41975,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE DES PECHEURS 3ha 08a 12ca – plan en régularisation",
+     "sous_titre": "Fichier CITE DES PECHEURS 3ha 08a 12ca.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_DES_PECHEURS_3ha_08a_12ca.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-10",
+     "taille": 25875254,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE DS IMMOBILIER – plan approuvé",
+     "sous_titre": "Fichier CITE DS IMMOBILIER.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2021-05-04",
+     "taille": 607392,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE LAGUNAIRE – plan approuvé",
+     "sous_titre": "Fichier CITE LAGUNAIRE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_LAGUNAIRE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-06-01",
+     "taille": 415561,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE MED COMPLEMENTAIRE – plan en régularisation",
+     "sous_titre": "Fichier CITE MED COMPLEMENTAIRE .dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_MED_COMPLEMENTAIRE_.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2016-09-16",
+     "taille": 1818109,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE MED – plan approuvé",
+     "sous_titre": "Fichier CITE MED.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_MED.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-03-04",
+     "taille": 397024,
+     "direction": "DR Grand-Bassam",
+     "titre": "CITE OULADINE – plan approuvé",
+     "sous_titre": "Fichier CITE OULADINE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/CITE_OULADINE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 164718,
+     "direction": "DR Grand-Bassam",
+     "titre": "EBOI – plan en régularisation",
+     "sous_titre": "Fichier EBOI.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/EBOI.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 181244,
+     "direction": "DR Grand-Bassam",
+     "titre": "ECHENE EXTENSION – plan en régularisation",
+     "sous_titre": "Fichier ECHENE EXTENSION.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/ECHENE_EXTENSION.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2021-04-23",
+     "taille": 219531,
+     "direction": "DR Grand-Bassam",
+     "titre": "ECHENE – plan approuvé",
+     "sous_titre": "Fichier ECHENE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/ECHENE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-12-13",
+     "taille": 26667371,
+     "direction": "DR Grand-Bassam",
+     "titre": "ECOVEL-CI – plan approuvé",
+     "sous_titre": "Fichier ECOVEL-CI.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2019-10-14",
+     "taille": 474912,
+     "direction": "DR Grand-Bassam",
+     "titre": "EZE BENIE – plan approuvé",
+     "sous_titre": "Fichier EZE BENIE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/EZE_BENIE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-09-10",
+     "taille": 25762739,
+     "direction": "DR Grand-Bassam",
+     "titre": "FRANCE RESIDENTIEL – plan approuvé",
+     "sous_titre": "Fichier FRANCE RESIDENTIEL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 230300,
+     "direction": "DR Grand-Bassam",
+     "titre": "GBAMELE (1) – plan en régularisation",
+     "sous_titre": "Fichier GBAMELE (1).dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/GBAMELE_1_.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-12-16",
+     "taille": 24816928,
+     "direction": "DR Grand-Bassam",
+     "titre": "IMPERIAL 1 – plan approuvé",
+     "sous_titre": "Fichier IMPERIAL 1.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-08-11",
+     "taille": 22387414,
+     "direction": "DR Grand-Bassam",
+     "titre": "IMPERIAL 2 – plan approuvé",
+     "sous_titre": "Fichier IMPERIAL 2.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 23985846,
+     "direction": "DR Grand-Bassam",
+     "titre": "IMPERIAL 3 – plan approuvé",
+     "sous_titre": "Fichier IMPERIAL 3.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 24077655,
+     "direction": "DR Grand-Bassam",
+     "titre": "IMPERIAL CONGO – plan approuvé",
+     "sous_titre": "Fichier IMPERIAL CONGO.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 23860341,
+     "direction": "DR Grand-Bassam",
+     "titre": "IMPERIAL ODDOS – plan approuvé",
+     "sous_titre": "Fichier IMPERIAL ODDOS.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 23865691,
+     "direction": "DR Grand-Bassam",
+     "titre": "IMPERIAL STADE – plan approuvé",
+     "sous_titre": "Fichier IMPERIAL STADE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 104929,
+     "direction": "DR Grand-Bassam",
+     "titre": "JERUSALEM_AZURETTI - PLAN DE MORCELLEMENT 2025 – plan en régularisation",
+     "sous_titre": "Fichier JERUSALEM_AZURETTI - PLAN DE MORCELLEMENT 2025.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/JERUSALEM_AZURETTI_-_PLAN_DE_MORCELLEMENT_2025.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-01-15",
+     "taille": 59265,
+     "direction": "DR Grand-Bassam",
+     "titre": "KONNEY  JONAS 18HECT – plan en régularisation",
+     "sous_titre": "Fichier KONNEY  JONAS 18HECT .dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/KONNEY_JONAS_18HECT_.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2016-08-26",
+     "taille": 131588,
+     "direction": "DR Grand-Bassam",
+     "titre": "KOUAME KONAN – plan approuvé",
+     "sous_titre": "Fichier KOUAME KONAN.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/KOUAME_KONAN.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2023-03-29",
+     "taille": 25476510,
+     "direction": "DR Grand-Bassam",
+     "titre": "LAKITE – plan approuvé",
+     "sous_titre": "Fichier LAKITE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-10-23",
+     "taille": 832096,
+     "direction": "DR Grand-Bassam",
+     "titre": "LES PERLES DU CANAL – plan approuvé",
+     "sous_titre": "Fichier LES PERLES DU CANAL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/LES_PERLES_DU_CANAL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-01-15",
+     "taille": 50396,
+     "direction": "DR Grand-Bassam",
+     "titre": "LOROUGNON KSY 4HECT – plan en régularisation",
+     "sous_titre": "Fichier LOROUGNON KSY 4HECT .dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/LOROUGNON_KSY_4HECT_.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-01-15",
+     "taille": 51322,
+     "direction": "DR Grand-Bassam",
+     "titre": "LOROUGNON SCI 5HECT – plan en régularisation",
+     "sous_titre": "Fichier LOROUGNON SCI 5HECT .dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/LOROUGNON_SCI_5HECT_.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2017-03-24",
+     "taille": 934208,
+     "direction": "DR Grand-Bassam",
+     "titre": "MAURIDIAYE – plan approuvé",
+     "sous_titre": "Fichier MAURIDIAYE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MAURIDIAYE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 25104737,
+     "direction": "DR Grand-Bassam",
+     "titre": "MOCKEY VILLE COMPLEMENTAIRE – plan approuvé",
+     "sous_titre": "Fichier MOCKEY VILLE COMPLEMENTAIRE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 1293143,
+     "direction": "DR Grand-Bassam",
+     "titre": "MOCKEY VILLE EXTENSION – plan approuvé",
+     "sous_titre": "Fichier MOCKEY VILLE EXTENSION.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MOCKEY_VILLE_EXTENSION.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-03-10",
+     "taille": 3188624,
+     "direction": "DR Grand-Bassam",
+     "titre": "MOCKEY VILLE – plan approuvé",
+     "sous_titre": "Fichier MOCKEY VILLE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MOCKEY_VILLE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-09-29",
+     "taille": 1189565,
+     "direction": "DR Grand-Bassam",
+     "titre": "MOCKEY-VIILE COMPLEMENTAIRECADASTRE – plan en régularisation",
+     "sous_titre": "Fichier MOCKEY-VIILE COMPLEMENTAIRECADASTRE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MOCKEY-VIILE_COMPLEMENTAIRECADASTRE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-04-04",
+     "taille": 75769,
+     "direction": "DR Grand-Bassam",
+     "titre": "MODOUKOU ABEDE – plan en régularisation",
+     "sous_titre": "Fichier MODOUKOU ABEDE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MODOUKOU_ABEDE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 62619,
+     "direction": "DR Grand-Bassam",
+     "titre": "MODOUKOU OKL – plan en régularisation",
+     "sous_titre": "Fichier MODOUKOU OKL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MODOUKOU_OKL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2021-04-23",
+     "taille": 740209,
+     "direction": "DR Grand-Bassam",
+     "titre": "MONDOUKOU VILLAGE – plan approuvé",
+     "sous_titre": "Fichier MONDOUKOU VILLAGE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MONDOUKOU_VILLAGE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-04-13",
+     "taille": 59520,
+     "direction": "DR Grand-Bassam",
+     "titre": "MONDOUKOU-15HA-KOUAME_FELIX – plan en régularisation",
+     "sous_titre": "Fichier MONDOUKOU-15HA-KOUAME_FELIX.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MONDOUKOU-15HA-KOUAME_FELIX.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2017-07-02",
+     "taille": 525973,
+     "direction": "DR Grand-Bassam",
+     "titre": "MOOSSOU EXTENSION NORD – plan approuvé",
+     "sous_titre": "Fichier MOOSSOU EXTENSION NORD.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/MOOSSOU_EXTENSION_NORD.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2025-02-19",
+     "taille": 27631184,
+     "direction": "DR Grand-Bassam",
+     "titre": "N'ZIMAKRO VILLAGE – plan approuvé",
+     "sous_titre": "Fichier N'ZIMAKRO VILLAGE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-06-26",
+     "taille": 1642656,
+     "direction": "DR Grand-Bassam",
+     "titre": "N'ZIMANKRO 1er TRANCHE – plan approuvé",
+     "sous_titre": "Fichier N'ZIMANKRO 1er TRANCHE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/N_ZIMANKRO_1er_TRANCHE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-06-08",
+     "taille": 1279231,
+     "direction": "DR Grand-Bassam",
+     "titre": "N'ZIMANKRO 2ème TRANCHE – plan approuvé",
+     "sous_titre": "Fichier N'ZIMANKRO 2ème TRANCHE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/N_ZIMANKRO_2eme_TRANCHE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2020-10-15",
+     "taille": 464806,
+     "direction": "DR Grand-Bassam",
+     "titre": "N'ZIMANKRO 3ème TRANCHE – plan approuvé",
+     "sous_titre": "Fichier N'ZIMANKRO 3ème TRANCHE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/N_ZIMANKRO_3eme_TRANCHE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-08-13",
+     "taille": 114669,
+     "direction": "DR Grand-Bassam",
+     "titre": "OBROU AGBADA – plan en régularisation",
+     "sous_titre": "Fichier OBROU AGBADA.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/OBROU_AGBADA.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 173207,
+     "direction": "DR Grand-Bassam",
+     "titre": "OCEAN CANAL EXTENSION – plan en régularisation",
+     "sous_titre": "Fichier OCEAN CANAL EXTENSION.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/OCEAN_CANAL_EXTENSION.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2019-09-11",
+     "taille": 296538,
+     "direction": "DR Grand-Bassam",
+     "titre": "OCEAN CANAL – plan approuvé",
+     "sous_titre": "Fichier OCEAN CANAL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/OCEAN_CANAL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 251208,
+     "direction": "DR Grand-Bassam",
+     "titre": "PERLE DU CANAL EXTENSION 1 – plan en régularisation",
+     "sous_titre": "Fichier PERLE DU CANAL EXTENSION 1.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/PERLE_DU_CANAL_EXTENSION_1.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 235451,
+     "direction": "DR Grand-Bassam",
+     "titre": "PERLE DU CANAL EXTENSION 2 – plan en régularisation",
+     "sous_titre": "Fichier PERLE DU CANAL EXTENSION 2.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/PERLE_DU_CANAL_EXTENSION_2.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 267506,
+     "direction": "DR Grand-Bassam",
+     "titre": "PERLE DU CANAL EXTENSON 3 – plan en régularisation",
+     "sous_titre": "Fichier PERLE DU CANAL EXTENSON 3.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/PERLE_DU_CANAL_EXTENSON_3.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-04-02",
+     "taille": 1080365,
+     "direction": "DR Grand-Bassam",
+     "titre": "PLAN POUR ARRETE MODIFICATIF MOCKEY VILLE EXT-A3-ECHELLE 1-5000 – plan en régularisation",
+     "sous_titre": "Fichier PLAN POUR ARRETE MODIFICATIF MOCKEY VILLE EXT-A3-ECHELLE 1-5000.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/PLAN_POUR_ARRETE_MODIFICATIF_MOCKEY_VILLE_EXT-A3-ECHELLE_1-5000.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-10-08",
+     "taille": 26493998,
+     "direction": "DR Grand-Bassam",
+     "titre": "RAGGI ANNE MARIE – plan approuvé",
+     "sous_titre": "Fichier RAGGI ANNE MARIE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2016-01-30",
+     "taille": 982240,
+     "direction": "DR Grand-Bassam",
+     "titre": "VENISE – plan approuvé",
+     "sous_titre": "Fichier VENISE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/VENISE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2015-10-31",
+     "taille": 1243670,
+     "direction": "DR Grand-Bassam",
+     "titre": "VILLAGE ARTISANAL – plan approuvé",
+     "sous_titre": "Fichier VILLAGE ARTISANAL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/VILLAGE_ARTISANAL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 43376,
+     "direction": "DR Grand-Bassam",
+     "titre": "VITRE II REGUL GBADOU 42 HA – plan en régularisation",
+     "sous_titre": "Fichier VITRE II REGUL GBADOU 42 HA.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/VITRE_II_REGUL_GBADOU_42_HA.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2024-11-13",
+     "taille": 1381568,
+     "direction": "DR Grand-Bassam",
+     "titre": "VITRE II RESIDENTIEL – plan approuvé",
+     "sous_titre": "Fichier VITRE II RESIDENTIEL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/VITRE_II_RESIDENTIEL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 88640,
+     "direction": "DR Grand-Bassam",
+     "titre": "YACEVILLE – plan en régularisation",
+     "sous_titre": "Fichier YACEVILLE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/YACEVILLE.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 177319,
+     "direction": "DR Grand-Bassam",
+     "titre": "YAKASSE 1 NEW WGS84-1 – plan en régularisation",
+     "sous_titre": "Fichier YAKASSE 1 NEW WGS84-1.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/YAKASSE_1_NEW_WGS84-1.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2021-02-23",
+     "taille": 186528,
+     "direction": "DR Grand-Bassam",
+     "titre": "YAKASSE EXTENSION – plan approuvé",
+     "sous_titre": "Fichier YAKASSE EXTENSION.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/YAKASSE_EXTENSION.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-05-13",
+     "taille": 216826,
+     "direction": "DR Grand-Bassam",
+     "titre": "yakasse residentiel EXT – plan en régularisation",
+     "sous_titre": "Fichier yakasse residentiel EXT.dxf",
+     "fichier": "data/bibliotheque/secteur/dwg/yakasse_residentiel_EXT.dxf"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 739455,
+     "direction": "DR Grand-Bassam",
+     "titre": "YAKASSE RESIDENTIEL – plan approuvé",
+     "sous_titre": "Fichier YAKASSE RESIDENTIEL.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/YAKASSE_RESIDENTIEL.dwg"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-27",
+     "taille": 2700573,
+     "direction": "DR Grand-Bassam",
+     "titre": "ZEA GROUPE – plan en régularisation",
+     "sous_titre": "Fichier ZEA GROUPE.dwg",
+     "fichier": "data/bibliotheque/secteur/dwg/ZEA_GROUPE.dwg"
+    }
+   ],
+   "excel": [
+    {
+     "titre": "État des lotissements de Grand-Bassam (110 lotissements)",
+     "fichier": "data/bibliotheque/secteur/excel/ETAT_LOTISSEMENTS_GRAND_BASSAM.xlsx",
+     "taille": 61368,
+     "date": "2026-11-27",
+     "direction": "DR Grand-Bassam",
+     "localite": "Grand-Bassam"
+    },
+    {
+     "localite": "Grand-Bassam",
+     "date": "2026-11-02",
+     "taille": 17695,
+     "direction": "DR Grand-Bassam",
+     "titre": "2.LISTE DES LOTISSEMENTS APPROVES",
+     "sous_titre": "Fichier 2.LISTE DES LOTISSEMENTS APPROVES.xlsx",
+     "fichier": "data/bibliotheque/secteur/excel/2.LISTE_DES_LOTISSEMENTS_APPROVES.xlsx"
+    }
+   ],
+   "sig": [
+    {
+     "titre": "Assemblage des plans de Grand-Bassam (GeoPackage)",
+     "sous_titre": "Plans DTC, DMISSA, Direction MULCV et scans vectorisés ; 87 polygonales de lotissements · EPSG:32630",
+     "date": "2026-11-27",
+     "direction": "DR Grand-Bassam",
+     "localite": "Grand-Bassam"
+    }
+   ],
+   "vecto": [
+    {
+     "titre": "ALK – vectorisation (lots)",
+     "sous_titre": "284 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT002.geojson",
+     "taille": 66265,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT002",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "AZUR – vectorisation (lots)",
+     "sous_titre": "176 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT009.geojson",
+     "taille": 38343,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT009",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CAFOP 1 EXTENSION – vectorisation (lots)",
+     "sous_titre": "17 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT014.geojson",
+     "taille": 3919,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT014",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE AWO – vectorisation (lots)",
+     "sous_titre": "184 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT008.geojson",
+     "taille": 39737,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT008",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE AZUR 2 – vectorisation (lots)",
+     "sous_titre": "3 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT010.geojson",
+     "taille": 1616,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT010",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE BELLE FLEUR – vectorisation (lots)",
+     "sous_titre": "972 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT011.geojson",
+     "taille": 225497,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT011",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE D.S IMMOBILIER – vectorisation (lots)",
+     "sous_titre": "48 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT020.geojson",
+     "taille": 23264,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT020",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES ANGES RAJOUT – vectorisation (lots)",
+     "sous_titre": "415 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT005.geojson",
+     "taille": 105949,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT005",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES ARTISANS – vectorisation (lots)",
+     "sous_titre": "118 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT007.geojson",
+     "taille": 25436,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT007",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE DES PECHEURS – vectorisation (lots)",
+     "sous_titre": "1 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT065.geojson",
+     "taille": 377,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT065",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE JERUSALEM – vectorisation (lots)",
+     "sous_titre": "165 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT036.geojson",
+     "taille": 36318,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT036",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE MED COMPLEMENTAIRE – vectorisation (lots)",
+     "sous_titre": "562 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT045.geojson",
+     "taille": 124599,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT045",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "CITE RAGGI ANNE-MARIE – vectorisation (lots)",
+     "sous_titre": "84 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT070.geojson",
+     "taille": 18307,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT070",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "COMITE VILLAGE ARTISANAL EXTENSION – vectorisation (lots)",
+     "sous_titre": "70 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT019.geojson",
+     "taille": 16750,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT019",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "ECHENE – vectorisation (lots)",
+     "sous_titre": "181 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT022.geojson",
+     "taille": 72000,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT022",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "ECHENE EXTENSION – vectorisation (lots)",
+     "sous_titre": "1 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT023.geojson",
+     "taille": 687,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT023",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "EZEBENIE – vectorisation (lots)",
+     "sous_titre": "233 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT026.geojson",
+     "taille": 57438,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT026",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "GBAMELE – vectorisation (lots)",
+     "sous_titre": "538 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT028.geojson",
+     "taille": 121586,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT028",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "GENERATION BLOUSSOUE – vectorisation (lots)",
+     "sous_titre": "485 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT029.geojson",
+     "taille": 104284,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT029",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "IMPERIAL 2ème Extension – vectorisation (lots)",
+     "sous_titre": "1357 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GB038.geojson",
+     "taille": 314471,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GB038",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "IMPERIAL II – vectorisation (lots)",
+     "sous_titre": "744 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT032.geojson",
+     "taille": 184908,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT032",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "IMPERIAL ODDOS – vectorisation (lots)",
+     "sous_titre": "220 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT034.geojson",
+     "taille": 48249,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT034",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "KOUAME KONAN 39 ha – vectorisation (lots)",
+     "sous_titre": "235 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT038.geojson",
+     "taille": 53388,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT038",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "LES PERLES DU CANAL EXTENSION 1 – vectorisation (lots)",
+     "sous_titre": "211 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT067.geojson",
+     "taille": 45601,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT067",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "LES PERLES DU CANAL EXTENSION 2 – vectorisation (lots)",
+     "sous_titre": "223 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT068.geojson",
+     "taille": 47528,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT068",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "LES PERLES DU CANAL EXTENSION 3 – vectorisation (lots)",
+     "sous_titre": "217 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT069.geojson",
+     "taille": 47154,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT069",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "LOROUGNON SCI 5HECT – vectorisation (lots)",
+     "sous_titre": "1 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/GBP01.geojson",
+     "taille": 379,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=GBP01",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "MAURIADIAYE – vectorisation (lots)",
+     "sous_titre": "230 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT043.geojson",
+     "taille": 50315,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT043",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "MONDOUKOU AGBEDE – vectorisation (lots)",
+     "sous_titre": "26 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT049.geojson",
+     "taille": 5638,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT049",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "MONDOUKOU EBOI – vectorisation (lots)",
+     "sous_titre": "351 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT050.geojson",
+     "taille": 74915,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT050",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "MONDOUKOU OLK CONSTRUCTION – vectorisation (lots)",
+     "sous_titre": "23 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT051.geojson",
+     "taille": 5048,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT051",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "MONDOUKOU VILLAGE – vectorisation (lots)",
+     "sous_titre": "238 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT052.geojson",
+     "taille": 53198,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT052",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "MOOSSOU EXTENSION NORD – vectorisation (lots)",
+     "sous_titre": "925 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT054.geojson",
+     "taille": 196958,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT054",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "OCEAN CANAL – vectorisation (lots)",
+     "sous_titre": "385 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT059.geojson",
+     "taille": 110076,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT059",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "VITRE II RESIDENTIEL REGUL – vectorisation (lots)",
+     "sous_titre": "8 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT074.geojson",
+     "taille": 2757,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT074",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "YACE VILLE – vectorisation (lots)",
+     "sous_titre": "338 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT075.geojson",
+     "taille": 72985,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT075",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE 1 – vectorisation (lots)",
+     "sous_titre": "98 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT076.geojson",
+     "taille": 21111,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT076",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE EXTENSION – vectorisation (lots)",
+     "sous_titre": "134 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT077.geojson",
+     "taille": 29762,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT077",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE RESIDENTIEL – vectorisation (lots)",
+     "sous_titre": "752 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT078.geojson",
+     "taille": 160488,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT078",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "YAKASSE RESIDENTIEL EXTENSION – vectorisation (lots)",
+     "sous_titre": "1 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT079.geojson",
+     "taille": 995,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT079",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    },
+    {
+     "titre": "ZEA GOLDEN FUTURE CITY – vectorisation (lots)",
+     "sous_titre": "1 lots · GeoJSON WGS84",
+     "fichier": "data/vectorisation/LT080.geojson",
+     "taille": 1355,
+     "date": "2026-11-28",
+     "localite": "Grand-Bassam",
+     "lien": "cartographie.html?lotissement=LT080",
+     "lien_txt": "Voir sur la carte",
+     "direction": "DR Grand-Bassam"
+    }
+   ]
+  }
+ }
+}

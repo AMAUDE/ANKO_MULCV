@@ -45,8 +45,10 @@
   <div class="box">
     <header><h3 id="plan-title">Plan de lotissement</h3><button id="plan-close" aria-label="Fermer">×</button></header>
     <div class="body"><div id="plan-map"></div>
-      <div class="foot"><label>Transparence du plan <input type="range" id="plan-op" min="0.1" max="1" step="0.05" value="0.85"></label>
-        <span>Plan géoréférencé : source des données de ce lotissement.</span></div></div>
+      <div class="foot"><select id="plan-sel" aria-label="Plan scanné" hidden></select>
+        <label>Transparence du plan <input type="range" id="plan-op" min="0.1" max="1" step="0.05" value="0.85"></label>
+        <label><input type="checkbox" id="plan-vec" checked> Vectorisation (lots en rouge)</label>
+        <span>Plan scanné géoréférencé : source et justification de la vectorisation de ce lotissement.</span></div></div>
   </div>
 </div>
 
@@ -63,6 +65,7 @@ const map = L.map("map", { zoomControl: true, maxZoom: 21 }).setView([7.54, -5.5
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 21, maxNativeZoom: 19, attribution: "© OpenStreetMap" }).addTo(map);
 const sat = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 21, maxNativeZoom: 19, attribution: "Imagerie © Esri" });
 L.control.layers({ "Plan": osm, "Satellite": sat }, null, { position: "topright" }).addTo(map);
+map.createPane("plans").style.zIndex = 350;                      // plans scannés sous les lots
 const gMarkers = L.layerGroup().addTo(map), gOutline = L.layerGroup().addTo(map), gDetail = L.layerGroup().addTo(map);
 
 /* ---------- filtrage ---------- */
@@ -125,7 +128,7 @@ function refresh(fit) {
     L.circleMarker(l.centre, { radius: 8, color: "#fff", weight: 2, fillColor: c, fillOpacity: .95 }).bindTooltip(ANKO.esc(l.nom)).on("click", () => select(l.id, true)).addTo(gMarkers);
   });
   const ids = new Set(onMap.map((l) => l.id));
-  L.geoJSON({ type: "FeatureCollection", features: S.lotiss.filter((f) => ids.has(f.properties.id)) }, { style: { color: "#0B2545", weight: 2, fillOpacity: .05 }, interactive: false }).addTo(gOutline);
+  L.geoJSON({ type: "FeatureCollection", features: S.lotiss.filter((f) => ids.has(f.properties.id)) }, { style: { color: "#0B2545", weight: 2, fill: false }, interactive: false }).addTo(gOutline);
   drawDetail();
   if (fit) {
     const pts = onMap.map((l) => l.centre);
@@ -135,12 +138,13 @@ function refresh(fit) {
 }
 
 function lotStyle(p) {
+  if (S.planLayer) return { color: "#d7191c", weight: 1.2, fillOpacity: 0 };   // plan scanné affiché : contours seuls
   const base = { color: "#7a4a12", weight: 1, fillOpacity: .5 };
   if (p.acte) return { ...base, fillColor: "#009E60" };
   return p.demandeur ? { ...base, fillColor: "#F7B955" } : { ...base, fillColor: "#c9d1da" };
 }
 function lotPopup(p) {
-  return `<b>Îlot ${p.ilot} · Lot ${p.lot}</b><br>Demandeur : ${p.demandeur ? ANKO.esc(p.demandeur) : "<i>non renseigné</i>"}${p.superficie_m2 ? `<br>Superficie : ${p.superficie_m2} m²` : ""}<br>Acte : ${p.acte ? ANKO.esc(p.acte) : "aucun"}`;
+  return `<b>Îlot ${ANKO.esc(p.ilot)} · Lot ${ANKO.esc(p.lot)}</b><br>Demandeur : ${p.demandeur ? ANKO.esc(p.demandeur) : "<i>non renseigné</i>"}${p.superficie_m2 ? `<br>Superficie : ${p.superficie_m2} m²` : ""}`;
 }
 function drawDetail() {
   gDetail.clearLayers();
@@ -161,7 +165,7 @@ function showInfo(id) {
   const l = S.L.find((x) => x.id === id); if (!l) return;
   S.sel = id;
   const etatCls = l.etat === "approuvé" ? "ok" : l.etat === "annulé" ? "bad" : "warn";
-  const planOK = l.sur_carte && (l.plan_image || l.plan_tuiles);
+  const planOK = (l.plans && l.plans.length) || (l.sur_carte && (l.plan_image || l.plan_tuiles));
   $("info").innerHTML = `
     <h3>${ANKO.esc(l.nom)}</h3>
     <dl class="info-grid">
@@ -171,34 +175,54 @@ function showInfo(id) {
       <dt>État</dt><dd>${tag(l.etat, etatCls)}</dd>
       <dt>Statut</dt><dd>${tag(l.statut === "normal" ? "Normal" : "En régularisation", l.statut === "normal" ? "" : "warn")}</dd>
       <dt>Îlots</dt><dd>${l.nb_ilots}</dd><dt>Lots</dt><dd>${l.nb_lots}</dd>
+      ${l.nb_lots_demandeur ? `<dt>Lots avec demandeur</dt><dd>${l.nb_lots_demandeur}</dd>` : ""}
       <dt>Demandeur</dt><dd>${ANKO.esc(l.demandeur || "-")}</dd>
       <dt>Caractéristiques</dt><dd style="font-weight:400">${[l.conforme === true ? "conforme" : l.conforme === false ? "non conforme" : "", l.habite === true ? "habité" : l.habite === false ? "non habité" : "", l.milieu, l.conflit ? "en conflit" : "", l.actes ? "avec actes" : ""].filter(Boolean).join(" · ")}</dd>
     </dl>
     <div id="plan-zone">${planOK
-      ? `<button class="btn" id="plan-btn" style="margin-top:.8rem">Voir le plan</button>`
-      : `<p class="empty" style="padding:.8rem 0 0">${l.sur_carte ? "Plan non disponible." : "Ce lotissement n'est pas encore sur la carte."}</p>`}</div>`;
+      ? `<button class="btn" id="plan-btn" style="margin-top:.8rem">Voir le plan scanné${l.plans && l.plans.length > 1 ? ` (${l.plans.length})` : ""}</button>`
+      : `<p class="empty" style="padding:.8rem 0 0">${l.sur_carte ? "Plan scanné non disponible." : "Ce lotissement n'est pas encore sur la carte."}</p>`}</div>`;
   if (planOK) $("plan-btn").onclick = () => openPlan(l);
 }
 
-function planLayer(l, opacity) {
-  if (l.plan_tuiles) return L.tileLayer(l.plan_tuiles, { maxZoom: 22, opacity });
-  return L.imageOverlay(l.plan_image, l.plan_bounds, { opacity });
+const plansOf = (l) => (l.plans && l.plans.length) ? l.plans : (l.plan_image ? [{ titre: "Plan", image: l.plan_image, bounds: l.plan_bounds }] : []);
+function planLayer(l, opacity, k, pane) {
+  if (l.plan_tuiles) return L.tileLayer(l.plan_tuiles, { maxZoom: 22, opacity, pane });
+  const p = plansOf(l)[k || 0];
+  return L.imageOverlay(p.image, p.bounds, { opacity, pane });
 }
-function clearPlanOverlay() { if (S.planLayer) { map.removeLayer(S.planLayer); S.planLayer = null; } }
+function clearPlanOverlay() { if (S.planLayer) { map.removeLayer(S.planLayer); S.planLayer = null; drawDetail(); } }
 
 let pmap = null;
 function openPlan(l) {
   clearPlanOverlay();
-  S.planLayer = planLayer(l, .85).addTo(map);                       // plan visible aussi sur la carte
+  S.planLayer = planLayer(l, .85, 0, "plans").addTo(map);           // plan visible aussi sur la carte, sous les lots
+  drawDetail();
   $("plan-title").textContent = "Plan de lotissement · " + l.nom;
   $("plan-modal").classList.add("show");
   if (pmap) pmap.remove();
   pmap = L.map("plan-map", { maxZoom: 21 }).setView(l.centre, 17);
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 21, maxNativeZoom: 19 }).addTo(pmap);
-  const pl = planLayer(l, .85).addTo(pmap);
+  pmap.createPane("plans").style.zIndex = 350;
+  let pl = planLayer(l, +$("plan-op").value, 0, "plans").addTo(pmap);
   $("plan-op").oninput = (e) => { pl.setOpacity(+e.target.value); S.planLayer && S.planLayer.setOpacity(+e.target.value); };
-  const m = pmap;
-  setTimeout(() => { m.invalidateSize(); m.fitBounds(l.plan_bounds || [l.centre, l.centre], { maxZoom: 20 }); }, 120);
+  const ps = plansOf(l);
+  $("plan-sel").hidden = ps.length < 2;
+  $("plan-sel").innerHTML = ps.map((p, i) => `<option value="${i}">${ANKO.esc(p.titre)}</option>`).join("");
+  $("plan-sel").onchange = (e) => {
+    const k = +e.target.value;
+    pmap.removeLayer(pl); pl = planLayer(l, +$("plan-op").value, k, "plans").addTo(pmap);
+    if (S.planLayer) map.removeLayer(S.planLayer);
+    S.planLayer = planLayer(l, +$("plan-op").value, k, "plans").addTo(map);
+  };
+  const vec = L.geoJSON({ type: "FeatureCollection", features: lotsOf(l.id) }, {
+    style: { color: "#d7191c", weight: 1.2, fill: false },
+    onEachFeature: (f, layer) => layer.bindTooltip(`Îlot ${ANKO.esc(f.properties.ilot)} · Lot ${ANKO.esc(f.properties.lot)}`, { sticky: true }),
+  });
+  if ($("plan-vec").checked) vec.addTo(pmap);
+  $("plan-vec").onchange = (e) => e.target.checked ? vec.addTo(pmap) : pmap.removeLayer(vec);
+  const m = pmap, pb = (ps[0] && ps[0].bounds) || l.plan_bounds;
+  setTimeout(() => { m.invalidateSize(); m.fitBounds(pb || [l.centre, l.centre], { maxZoom: 20 }); }, 120);
 }
 $("plan-close").onclick = () => $("plan-modal").classList.remove("show");
 $("plan-modal").onclick = (e) => e.target.id === "plan-modal" && $("plan-modal").classList.remove("show");
@@ -210,6 +234,7 @@ function select(id, fit) {
   if (!id) { S.sel = null; $("info").innerHTML = '<p class="empty">Sélectionnez un lotissement sur la carte, ou utilisez la recherche et les filtres.</p>'; return; }
   showInfo(id);
   const l = S.L.find((x) => x.id === id);
+  if (!l.sur_carte && l.plan_bounds && fit) map.fitBounds(l.plan_bounds, { maxZoom: 19 });
   if (l.sur_carte) {
     const f = S.lotiss.find((x) => x.properties.id === id);
     if (f) S.hl = L.geoJSON(f, { style: { color: "#F77F00", weight: 4, fill: false }, interactive: false }).addTo(map);
