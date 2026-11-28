@@ -60,8 +60,7 @@ const S = { L: [], lots: [], lotiss: [], f: { district: "", region: "", departem
 const LEVELS = [...ANKO.levels.map(([k, t]) => [k, t]), ["lotissement", "Lotissement"]];
 const PAIRS = { normal: "regul", regul: "normal", conforme: "nonconforme", nonconforme: "conforme", habite: "nonhabite", nonhabite: "habite", urbain: "village", village: "urbain" };
 const COLORS = { "approuvé": "#009E60", "non approuvé": "#F77F00", "annulé": "#c0392b" };
-const opacity = 1
-const fill_opacity =0
+style: { color: "#0B2545", weight: 2, fill: false }
 
 const map = L.map("map", { zoomControl: true, maxZoom: 21 }).setView([7.54, -5.55], 7);
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 21, maxNativeZoom: 19, attribution: "© OpenStreetMap" }).addTo(map);
