@@ -129,7 +129,15 @@ function refresh(fit) {
     L.circleMarker(l.centre, { radius: 8, color: "#fff", weight: 2, fillColor: c, fillOpacity: .95 }).bindTooltip(ANKO.esc(l.nom)).on("click", () => select(l.id, true)).addTo(gMarkers);
   });
   const ids = new Set(onMap.map((l) => l.id));
-  L.geoJSON({ type: "FeatureCollection", features: S.lotiss.filter((f) => ids.has(f.properties.id)) }, { style: { color: "#0B2545", weight: 1, opacity:1 ,fill: false }, interactive: false }).addTo(gOutline);
+  L.geoJSON({ type: "FeatureCollection", features: S.lotiss.filter((f) => ids.has(f.properties.id)) }, {
+    style: {
+        color: "#0B2545",
+        weight: 1.5,
+        opacity: 0.25,
+        fill: false
+    },
+    interactive: false
+}).addTo(gOutline);
   drawDetail();
   if (fit) {
     const pts = onMap.map((l) => l.centre);
