@@ -36,13 +36,6 @@ ANKO.header = (active) => {
       <nav class="nav">${links}</nav>
     </div></header>`;
 };
-style: {
-    color: COLORS[statut],
-    opacity: OPACITY,
-    fillOpacity: fill_opacity,
-    weight: 1.5
-}
-
 ANKO.footer = () => {
   const f = document.getElementById("site-footer");
   if (!f) return;
