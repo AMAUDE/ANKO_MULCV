@@ -12,7 +12,7 @@ Aucun serveur : tout fonctionne sur **GitHub Pages**.
 | Bibliothèque | `bibliotheque.html` | Catalogue physique / numérique par direction |
 | Administration | `admin.html` | Dépôt de fichiers sans code (via GitHub) |
 
-> **Les données actuelles sont FICTIVES** (63 lotissements d'exemple). Remplacez-les par les vraies (voir plus bas).
+> **Données publiées : lotissements de Grand-Bassam** (contours, îlots et lots). Aucune donnée personnelle n'est publiée : la base des actes (`data/actes.json`) reste vide en ligne.
 
 ## Voir le site en local
 

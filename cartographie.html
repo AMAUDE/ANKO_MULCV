@@ -140,7 +140,7 @@ function lotStyle(p) {
   return p.demandeur ? { ...base, fillColor: "#F7B955" } : { ...base, fillColor: "#c9d1da" };
 }
 function lotPopup(p) {
-  return `<b>Îlot ${p.ilot} · Lot ${p.lot}</b><br>Demandeur : ${p.demandeur ? ANKO.esc(p.demandeur) : "<i>non renseigné</i>"}<br>Superficie : ${p.superficie_m2} m²<br>Acte : ${p.acte ? ANKO.esc(p.acte) : "aucun"}`;
+  return `<b>Îlot ${p.ilot} · Lot ${p.lot}</b><br>Demandeur : ${p.demandeur ? ANKO.esc(p.demandeur) : "<i>non renseigné</i>"}${p.superficie_m2 ? `<br>Superficie : ${p.superficie_m2} m²` : ""}<br>Acte : ${p.acte ? ANKO.esc(p.acte) : "aucun"}`;
 }
 function drawDetail() {
   gDetail.clearLayers();
@@ -172,7 +172,7 @@ function showInfo(id) {
       <dt>Statut</dt><dd>${tag(l.statut === "normal" ? "Normal" : "En régularisation", l.statut === "normal" ? "" : "warn")}</dd>
       <dt>Îlots</dt><dd>${l.nb_ilots}</dd><dt>Lots</dt><dd>${l.nb_lots}</dd>
       <dt>Demandeur</dt><dd>${ANKO.esc(l.demandeur || "-")}</dd>
-      <dt>Caractéristiques</dt><dd style="font-weight:400">${[l.conforme ? "conforme" : "non conforme", l.habite ? "habité" : "non habité", l.milieu, l.conflit ? "en conflit" : "", l.actes ? "avec actes" : ""].filter(Boolean).join(" · ")}</dd>
+      <dt>Caractéristiques</dt><dd style="font-weight:400">${[l.conforme === true ? "conforme" : l.conforme === false ? "non conforme" : "", l.habite === true ? "habité" : l.habite === false ? "non habité" : "", l.milieu, l.conflit ? "en conflit" : "", l.actes ? "avec actes" : ""].filter(Boolean).join(" · ")}</dd>
     </dl>
     <div id="plan-zone">${planOK
       ? `<button class="btn" id="plan-btn" style="margin-top:.8rem">Voir le plan</button>`
