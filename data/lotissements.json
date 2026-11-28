@@ -11,7 +11,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0780/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-08-18",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/ALK_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -25,14 +25,41 @@
    5.224464,
    -3.783749
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000197.webp",
+  "plan_bounds": [
+   [
+    5.2195797,
+    -3.7875251
+   ],
+   [
+    5.2280703,
+    -3.7783746
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 23,
   "nb_lots": 279,
   "etat_global": "CONFORME – POSITION À VÉRIFIER",
   "observations": "source écartée : DMISSA (281 lots numérotés)",
-  "nb_lots_carte": 284
+  "nb_lots_carte": 284,
+  "plans": [
+   {
+    "titre": "LOTISSEMENT ALK (2014) · a86-00000197",
+    "image": "data/plans/a86-00000197.webp",
+    "bounds": [
+     [
+      5.2195797,
+      -3.7875251
+     ],
+     [
+      5.2280703,
+      -3.7783746
+     ]
+    ],
+    "code": "a86-00000197"
+   }
+  ],
+  "nb_lots_demandeur": 190
  },
  {
   "id": "GB002",
@@ -46,7 +73,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0777/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_AMPATHE_BA_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -67,7 +94,9 @@
   "nb_lots": 9,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 9
+  "nb_lots_carte": 9,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT003",
@@ -81,7 +110,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0165/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-06-14",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_DES_ANGES_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -95,14 +124,56 @@
    5.241627,
    -3.778052
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000639.webp",
+  "plan_bounds": [
+   [
+    5.209013,
+    -3.8111502
+   ],
+   [
+    5.2481168,
+    -3.7657729
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 107,
   "nb_lots": 907,
   "etat_global": "CONFORME – POSITION À VÉRIFIER",
   "observations": "",
-  "nb_lots_carte": 932
+  "nb_lots_carte": 932,
+  "plans": [
+   {
+    "titre": "CITE DES ANGES · a86-00000639",
+    "image": "data/plans/a86-00000639.webp",
+    "bounds": [
+     [
+      5.209013,
+      -3.8111502
+     ],
+     [
+      5.2481168,
+      -3.7657729
+     ]
+    ],
+    "code": "a86-00000639"
+   },
+   {
+    "titre": "CITE DES ANGES (2016) · a86-00000670",
+    "image": "data/plans/a86-00000670.webp",
+    "bounds": [
+     [
+      5.2301742,
+      -3.7979217
+     ],
+     [
+      5.2503818,
+      -3.7677713
+     ]
+    ],
+    "code": "a86-00000670"
+   }
+  ],
+  "nb_lots_demandeur": 70
  },
  {
   "id": "LT004",
@@ -137,7 +208,9 @@
   "nb_lots": 684,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 684
+  "nb_lots_carte": 684,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT005",
@@ -151,7 +224,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "19-00010/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2019-05-16",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_DES_ANGES_RAJOUT_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -165,14 +238,56 @@
    5.246105,
    -3.784563
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000697.webp",
+  "plan_bounds": [
+   [
+    5.2300508,
+    -3.7871301
+   ],
+   [
+    5.2515679,
+    -3.7713794
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 89,
   "nb_lots": 410,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DMISSA (411 lots numérotés)",
-  "nb_lots_carte": 415
+  "nb_lots_carte": 415,
+  "plans": [
+   {
+    "titre": "CITE DES ANGES RAJOUT · a86-00000697",
+    "image": "data/plans/a86-00000697.webp",
+    "bounds": [
+     [
+      5.2300508,
+      -3.7871301
+     ],
+     [
+      5.2515679,
+      -3.7713794
+     ]
+    ],
+    "code": "a86-00000697"
+   },
+   {
+    "titre": "CITE DES ANGES RAJOUT (2019) · a86-00000707",
+    "image": "data/plans/a86-00000707.webp",
+    "bounds": [
+     [
+      5.2300039,
+      -3.7872602
+     ],
+     [
+      5.251476,
+      -3.7715841
+     ]
+    ],
+    "code": "a86-00000707"
+   }
+  ],
+  "nb_lots_demandeur": 130
  },
  {
   "id": "LT006",
@@ -186,7 +301,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00172/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-09-11",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_ANOH_GABRIEL_2020.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -196,14 +311,44 @@
   "conflit": true,
   "actes": false,
   "sur_carte": false,
-  "centre": null,
-  "plan_image": "",
-  "plan_bounds": null,
+  "centre": [
+   5.211828,
+   -3.804434
+  ],
+  "plan_image": "data/plans/a86-00000349.webp",
+  "plan_bounds": [
+   [
+    5.2099247,
+    -3.8071228
+   ],
+   [
+    5.2137318,
+    -3.8017446
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 14,
   "nb_lots": 116,
   "etat_global": "CONFORME – POSITION À VÉRIFIER",
-  "observations": ""
+  "observations": "",
+  "plans": [
+   {
+    "titre": "CITE ANOH GABRIEL (2020) · a86-00000349",
+    "image": "data/plans/a86-00000349.webp",
+    "bounds": [
+     [
+      5.2099247,
+      -3.8071228
+     ],
+     [
+      5.2137318,
+      -3.8017446
+     ]
+    ],
+    "code": "a86-00000349"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB007",
@@ -234,7 +379,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT007",
@@ -248,7 +395,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "17-0172/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2017-01-05",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_DES_ARTISANS_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -269,7 +416,9 @@
   "nb_lots": 117,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 118
+  "nb_lots_carte": 118,
+  "plans": [],
+  "nb_lots_demandeur": 90
  },
  {
   "id": "GB009",
@@ -300,7 +449,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT008",
@@ -335,7 +486,9 @@
   "nb_lots": 184,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 184
+  "nb_lots_carte": 184,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT009",
@@ -349,7 +502,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00166/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-09-10",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/AZUR_2020.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -363,14 +516,41 @@
    5.19984,
    -3.756713
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000660.webp",
+  "plan_bounds": [
+   [
+    5.197354,
+    -3.7644629
+   ],
+   [
+    5.2025134,
+    -3.7534194
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 22,
   "nb_lots": 175,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (173 lots numérotés)",
-  "nb_lots_carte": 176
+  "nb_lots_carte": 176,
+  "plans": [
+   {
+    "titre": "AZUR (2020) · a86-00000660",
+    "image": "data/plans/a86-00000660.webp",
+    "bounds": [
+     [
+      5.197354,
+      -3.7644629
+     ],
+     [
+      5.2025134,
+      -3.7534194
+     ]
+    ],
+    "code": "a86-00000660"
+   }
+  ],
+  "nb_lots_demandeur": 65
  },
  {
   "id": "LT010",
@@ -405,7 +585,9 @@
   "nb_lots": 3,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 3
+  "nb_lots_carte": 3,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB013",
@@ -436,7 +618,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT011",
@@ -450,7 +634,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0471/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-08-18",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_BELLE_FLEUR_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -464,14 +648,41 @@
    5.236206,
    -3.808115
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00001088.webp",
+  "plan_bounds": [
+   [
+    5.2276203,
+    -3.8257505
+   ],
+   [
+    5.2422982,
+    -3.7969858
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 115,
   "nb_lots": 961,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (961 lots numérotés)",
-  "nb_lots_carte": 972
+  "nb_lots_carte": 972,
+  "plans": [
+   {
+    "titre": "BASSAM CITE BELLE-FLEUR (2014) · a86-00001088",
+    "image": "data/plans/a86-00001088.webp",
+    "bounds": [
+     [
+      5.2276203,
+      -3.8257505
+     ],
+     [
+      5.2422982,
+      -3.7969858
+     ]
+    ],
+    "code": "a86-00001088"
+   }
+  ],
+  "nb_lots_demandeur": 207
  },
  {
   "id": "LT012",
@@ -485,7 +696,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00213/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-11-10",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/Betigbo_parcelle_A.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -499,14 +710,41 @@
    5.264659,
    -3.767761
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000611.webp",
+  "plan_bounds": [
+   [
+    5.2485601,
+    -3.7797271
+   ],
+   [
+    5.2755224,
+    -3.7602253
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 148,
   "nb_lots": 1800,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (1801 lots numérotés)",
-  "nb_lots_carte": 1828
+  "nb_lots_carte": 1828,
+  "plans": [
+   {
+    "titre": "BETIGBO ILE DE VITRE PARCELLE A (2020) · a86-00000611",
+    "image": "data/plans/a86-00000611.webp",
+    "bounds": [
+     [
+      5.2485601,
+      -3.7797271
+     ],
+     [
+      5.2755224,
+      -3.7602253
+     ]
+    ],
+    "code": "a86-00000611"
+   }
+  ],
+  "nb_lots_demandeur": 483
  },
  {
   "id": "LT001",
@@ -520,7 +758,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00218/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-11-19",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/Betigbo_parcelle_B.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -534,14 +772,41 @@
    5.267171,
    -3.753732
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000551.webp",
+  "plan_bounds": [
+   [
+    5.2596457,
+    -3.7670632
+   ],
+   [
+    5.2751638,
+    -3.7435607
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 152,
   "nb_lots": 1758,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (1755 lots numérotés)",
-  "nb_lots_carte": 1788
+  "nb_lots_carte": 1788,
+  "plans": [
+   {
+    "titre": "BETIGBO ILE DE VITRE  PARCELLE B (2020) · a86-00000551",
+    "image": "data/plans/a86-00000551.webp",
+    "bounds": [
+     [
+      5.2596457,
+      -3.7670632
+     ],
+     [
+      5.2751638,
+      -3.7435607
+     ]
+    ],
+    "code": "a86-00000551"
+   }
+  ],
+  "nb_lots_demandeur": 368
  },
  {
   "id": "LT013",
@@ -555,7 +820,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "",
   "date_arrete": "",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/Betigbo_parcelle_C.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -569,14 +834,41 @@
    5.256136,
    -3.75939
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000610.webp",
+  "plan_bounds": [
+   [
+    5.2477742,
+    -3.7728201
+   ],
+   [
+    5.2633022,
+    -3.7457184
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 199,
   "nb_lots": 1464,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (1463 lots numérotés)",
-  "nb_lots_carte": 1480
+  "nb_lots_carte": 1480,
+  "plans": [
+   {
+    "titre": "BETIGBO ILE DE VITRE PARCELLE C (2020) · a86-00000610",
+    "image": "data/plans/a86-00000610.webp",
+    "bounds": [
+     [
+      5.2477742,
+      -3.7728201
+     ],
+     [
+      5.2633022,
+      -3.7457184
+     ]
+    ],
+    "code": "a86-00000610"
+   }
+  ],
+  "nb_lots_demandeur": 381
  },
  {
   "id": "LT014",
@@ -611,7 +903,9 @@
   "nb_lots": 363,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 17
+  "nb_lots_carte": 17,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB019",
@@ -642,7 +936,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT015",
@@ -656,7 +952,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0779/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CAFOP_I.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -677,7 +973,9 @@
   "nb_lots": 362,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/CAFOP I.dwg (465 lots numérotés)",
-  "nb_lots_carte": 380
+  "nb_lots_carte": 380,
+  "plans": [],
+  "nb_lots_demandeur": 101
  },
  {
   "id": "LT016",
@@ -691,7 +989,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0447/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-11-25",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CAFOP_II_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -712,7 +1010,9 @@
   "nb_lots": 2584,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 2602
+  "nb_lots_carte": 2602,
+  "plans": [],
+  "nb_lots_demandeur": 1040
  },
  {
   "id": "LT017",
@@ -726,7 +1026,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0845/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CAFOP_RESIDENTIEL_2014.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -747,7 +1047,9 @@
   "nb_lots": 169,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/CAFOP RESIDENTIEL.dwg (232 lots numérotés)",
-  "nb_lots_carte": 173
+  "nb_lots_carte": 173,
+  "plans": [],
+  "nb_lots_demandeur": 76
  },
  {
   "id": "LT018",
@@ -782,7 +1084,9 @@
   "nb_lots": 688,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 688
+  "nb_lots_carte": 688,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT019",
@@ -817,7 +1121,9 @@
   "nb_lots": 109,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 70
+  "nb_lots_carte": 70,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT020",
@@ -831,7 +1137,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0778/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_D.S_IMMOBILIER_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -845,14 +1151,41 @@
    5.201788,
    -3.707658
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000360.webp",
+  "plan_bounds": [
+   [
+    5.1968274,
+    -3.7099247
+   ],
+   [
+    5.2049394,
+    -3.7003541
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 8,
   "nb_lots": 45,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (45 lots numérotés)",
-  "nb_lots_carte": 48
+  "nb_lots_carte": 48,
+  "plans": [
+   {
+    "titre": "CITE D.S. IMMOBILIER (2014) · a86-00000360",
+    "image": "data/plans/a86-00000360.webp",
+    "bounds": [
+     [
+      5.1968274,
+      -3.7099247
+     ],
+     [
+      5.2049394,
+      -3.7003541
+     ]
+    ],
+    "code": "a86-00000360"
+   }
+  ],
+  "nb_lots_demandeur": 45
  },
  {
   "id": "GB026",
@@ -866,7 +1199,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0020/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-03-03",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/DIELIMAR_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -880,14 +1213,56 @@
    5.226509,
    -3.829377
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000668.webp",
+  "plan_bounds": [
+   [
+    5.2200909,
+    -3.8359273
+   ],
+   [
+    5.2335859,
+    -3.8146487
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 14,
   "nb_lots": 102,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 349
+  "nb_lots_carte": 349,
+  "plans": [
+   {
+    "titre": "CITE DIELIMAR (2018) · a86-00000668",
+    "image": "data/plans/a86-00000668.webp",
+    "bounds": [
+     [
+      5.2200909,
+      -3.8359273
+     ],
+     [
+      5.2335859,
+      -3.8146487
+     ]
+    ],
+    "code": "a86-00000668"
+   },
+   {
+    "titre": "CITE DIELIMAR (2016) · a86-00000671",
+    "image": "data/plans/a86-00000671.webp",
+    "bounds": [
+     [
+      5.219756,
+      -3.8361291
+     ],
+     [
+      5.2337084,
+      -3.8144542
+     ]
+    ],
+    "code": "a86-00000671"
+   }
+  ],
+  "nb_lots_demandeur": 112
  },
  {
   "id": "LT021",
@@ -918,7 +1293,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
-  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)"
+  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT022",
@@ -932,7 +1309,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "17-0142/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2017-01-04",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/ECHENE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -946,14 +1323,41 @@
    5.189113,
    -3.68127
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000695.webp",
+  "plan_bounds": [
+   [
+    5.1863618,
+    -3.6867323
+   ],
+   [
+    5.1921873,
+    -3.67157
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 21,
   "nb_lots": 173,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (174 lots numérotés)",
-  "nb_lots_carte": 181
+  "nb_lots_carte": 181,
+  "plans": [
+   {
+    "titre": "ECHENE · a86-00000695",
+    "image": "data/plans/a86-00000695.webp",
+    "bounds": [
+     [
+      5.1863618,
+      -3.6867323
+     ],
+     [
+      5.1921873,
+      -3.67157
+     ]
+    ],
+    "code": "a86-00000695"
+   }
+  ],
+  "nb_lots_demandeur": 129
  },
  {
   "id": "LT023",
@@ -988,7 +1392,9 @@
   "nb_lots": 1,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 1
+  "nb_lots_carte": 1,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT024",
@@ -1002,7 +1408,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "19-00014/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2019-08-09",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_ECOVEL_2019_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1016,14 +1422,41 @@
    5.260004,
    -3.782373
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000470.webp",
+  "plan_bounds": [
+   [
+    5.2520507,
+    -3.7908596
+   ],
+   [
+    5.2662247,
+    -3.768468
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 118,
   "nb_lots": 1945,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 1990
+  "nb_lots_carte": 1990,
+  "plans": [
+   {
+    "titre": "CITE ECOVEL-CI (2019) · a86-00000470",
+    "image": "data/plans/a86-00000470.webp",
+    "bounds": [
+     [
+      5.2520507,
+      -3.7908596
+     ],
+     [
+      5.2662247,
+      -3.768468
+     ]
+    ],
+    "code": "a86-00000470"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB031",
@@ -1054,7 +1487,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT025",
@@ -1068,7 +1503,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0849/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/BASSAM_ESPOIR_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1082,14 +1517,41 @@
    5.227693,
    -3.771756
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000902.webp",
+  "plan_bounds": [
+   [
+    5.2207984,
+    -3.783835
+   ],
+   [
+    5.2408696,
+    -3.7564739
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 136,
   "nb_lots": 1039,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/BASSAM ESPOIR 2.dwg (1896 lots numérotés)",
-  "nb_lots_carte": 1050
+  "nb_lots_carte": 1050,
+  "plans": [
+   {
+    "titre": "BASSAM ESPOIR (2014) · a86-00000902",
+    "image": "data/plans/a86-00000902.webp",
+    "bounds": [
+     [
+      5.2207984,
+      -3.783835
+     ],
+     [
+      5.2408696,
+      -3.7564739
+     ]
+    ],
+    "code": "a86-00000902"
+   }
+  ],
+  "nb_lots_demandeur": 787
  },
  {
   "id": "LT026",
@@ -1103,7 +1565,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00023/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-01-22",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/EZE_BENIE.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1117,14 +1579,41 @@
    5.191192,
    -3.677447
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000730.webp",
+  "plan_bounds": [
+   [
+    5.1861711,
+    -3.6871616
+   ],
+   [
+    5.1953014,
+    -3.6721545
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 49,
   "nb_lots": 230,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (230 lots numérotés)",
-  "nb_lots_carte": 233
+  "nb_lots_carte": 233,
+  "plans": [
+   {
+    "titre": "EZE BENIE (2020) · a86-00000730",
+    "image": "data/plans/a86-00000730.webp",
+    "bounds": [
+     [
+      5.1861711,
+      -3.6871616
+     ],
+     [
+      5.1953014,
+      -3.6721545
+     ]
+    ],
+    "code": "a86-00000730"
+   }
+  ],
+  "nb_lots_demandeur": 68
  },
  {
   "id": "LT027",
@@ -1138,7 +1627,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0012/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-11-07",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/FRANCE_Residentiel.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1152,14 +1641,56 @@
    5.198179,
    -3.746908
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000391.webp",
+  "plan_bounds": [
+   [
+    5.1854441,
+    -3.783545
+   ],
+   [
+    5.2217264,
+    -3.7212388
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 13,
   "nb_lots": 80,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 82
+  "nb_lots_carte": 82,
+  "plans": [
+   {
+    "titre": "GRAND_BASSAM (QUARTIER FRANCE RESIDENTIEL ) · a86-00000391",
+    "image": "data/plans/a86-00000391.webp",
+    "bounds": [
+     [
+      5.1854441,
+      -3.783545
+     ],
+     [
+      5.2217264,
+      -3.7212388
+     ]
+    ],
+    "code": "a86-00000391"
+   },
+   {
+    "titre": "QUARTIER FRANCE RESIDENTIEL (2014) · a86-00000731",
+    "image": "data/plans/a86-00000731.webp",
+    "bounds": [
+     [
+      5.1952358,
+      -3.7507939
+     ],
+     [
+      5.2008209,
+      -3.7425839
+     ]
+    ],
+    "code": "a86-00000731"
+   }
+  ],
+  "nb_lots_demandeur": 14
  },
  {
   "id": "GB035",
@@ -1190,7 +1721,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT028",
@@ -1225,7 +1758,9 @@
   "nb_lots": 462,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 538
+  "nb_lots_carte": 538,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT029",
@@ -1260,7 +1795,9 @@
   "nb_lots": 485,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 485
+  "nb_lots_carte": 485,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB038",
@@ -1288,14 +1825,41 @@
    5.216307,
    -3.735017
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000727.webp",
+  "plan_bounds": [
+   [
+    5.2090525,
+    -3.7469658
+   ],
+   [
+    5.2239489,
+    -3.7241372
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 143,
   "nb_lots": 1357,
   "etat_global": "SCAN VECTORISÉ – À INTÉGRER",
   "observations": "plan scanné DU TM_a86-00000727 (ancien plan « Impérial Extension », 71 îlots / 1527 lots) : son emprise est déjà couverte par les lots d'IMPERIAL II, IMPERIAL III, IMPERIAL CONGO et voisins de l'assemblage ; pas de vectorisation séparée (à arbitrer)",
-  "nb_lots_carte": 1357
+  "nb_lots_carte": 1357,
+  "plans": [
+   {
+    "titre": "IMPERIAL 2ème Extension (1959) · a86-00000727",
+    "image": "data/plans/a86-00000727.webp",
+    "bounds": [
+     [
+      5.2090525,
+      -3.7469658
+     ],
+     [
+      5.2239489,
+      -3.7241372
+     ]
+    ],
+    "code": "a86-00000727"
+   }
+  ],
+  "nb_lots_demandeur": 2
  },
  {
   "id": "GB039",
@@ -1326,7 +1890,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT030",
@@ -1340,7 +1906,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0857/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/IMPERIAL_CONGO_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1361,7 +1927,9 @@
   "nb_lots": 533,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/IMPERIAL CONGO.dwg (627 lots numérotés)",
-  "nb_lots_carte": 538
+  "nb_lots_carte": 538,
+  "plans": [],
+  "nb_lots_demandeur": 29
  },
  {
   "id": "LT031",
@@ -1375,7 +1943,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0769/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/IMPERIAL_I.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1396,7 +1964,9 @@
   "nb_lots": 383,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DC_APPROUVE/IMPERIAL 1.dwg (489 lots numérotés)",
-  "nb_lots_carte": 387
+  "nb_lots_carte": 387,
+  "plans": [],
+  "nb_lots_demandeur": 56
  },
  {
   "id": "LT032",
@@ -1431,7 +2001,9 @@
   "nb_lots": 726,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DMISSA (725 lots numérotés)",
-  "nb_lots_carte": 744
+  "nb_lots_carte": 744,
+  "plans": [],
+  "nb_lots_demandeur": 89
  },
  {
   "id": "LT033",
@@ -1445,7 +2017,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0775/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/IMPERIAL_III_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1466,7 +2038,9 @@
   "nb_lots": 522,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/IMPERIAL 3.dwg (618 lots numérotés)",
-  "nb_lots_carte": 525
+  "nb_lots_carte": 525,
+  "plans": [],
+  "nb_lots_demandeur": 62
  },
  {
   "id": "LT034",
@@ -1480,7 +2054,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0859/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/IMPERIAL_ODDOS_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1501,7 +2075,9 @@
   "nb_lots": 203,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 220
+  "nb_lots_carte": 220,
+  "plans": [],
+  "nb_lots_demandeur": 17
  },
  {
   "id": "GB045",
@@ -1532,7 +2108,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT035",
@@ -1546,7 +2124,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0858/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/IMPERIAL_STADE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1567,7 +2145,9 @@
   "nb_lots": 252,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/IMPERIAL STADE.dwg (281 lots numérotés)",
-  "nb_lots_carte": 252
+  "nb_lots_carte": 252,
+  "plans": [],
+  "nb_lots_demandeur": 33
  },
  {
   "id": "LT036",
@@ -1602,7 +2182,9 @@
   "nb_lots": 165,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 165
+  "nb_lots_carte": 165,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT037",
@@ -1633,7 +2215,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
-  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)"
+  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT038",
@@ -1661,14 +2245,41 @@
    5.227067,
    -3.787458
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000709.webp",
+  "plan_bounds": [
+   [
+    5.2204236,
+    -3.7963113
+   ],
+   [
+    5.2315788,
+    -3.7791741
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 43,
   "nb_lots": 229,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DMISSA (229 lots numérotés)",
-  "nb_lots_carte": 235
+  "nb_lots_carte": 235,
+  "plans": [
+   {
+    "titre": "KOUAME KONAN 119 ha (2016) · a86-00000709",
+    "image": "data/plans/a86-00000709.webp",
+    "bounds": [
+     [
+      5.2204236,
+      -3.7963113
+     ],
+     [
+      5.2315788,
+      -3.7791741
+     ]
+    ],
+    "code": "a86-00000709"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT039",
@@ -1696,14 +2307,56 @@
    5.217071,
    -3.815425
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000582.webp",
+  "plan_bounds": [
+   [
+    5.2102544,
+    -3.827882
+   ],
+   [
+    5.2239981,
+    -3.7918321
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 152,
   "nb_lots": 1307,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DTC/CITE LAGUNAIRE_02_05_2024 NOUV.dwg (1012 lots numérotés)",
-  "nb_lots_carte": 1327
+  "nb_lots_carte": 1327,
+  "plans": [
+   {
+    "titre": "CITE LAGUNAIRE (2015) · a86-00000582",
+    "image": "data/plans/a86-00000582.webp",
+    "bounds": [
+     [
+      5.2102544,
+      -3.827882
+     ],
+     [
+      5.2239981,
+      -3.7918321
+     ]
+    ],
+    "code": "a86-00000582"
+   },
+   {
+    "titre": "CITE LAGUNAIRE (2014) · a86-00000583",
+    "image": "data/plans/a86-00000583.webp",
+    "bounds": [
+     [
+      5.2102982,
+      -3.827912
+     ],
+     [
+      5.2240599,
+      -3.7917425
+     ]
+    ],
+    "code": "a86-00000583"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT040",
@@ -1717,7 +2370,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0311/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-09-22",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/LAKITE_2016.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1731,14 +2384,41 @@
    5.243926,
    -3.814791
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000636.webp",
+  "plan_bounds": [
+   [
+    5.230098,
+    -3.8385299
+   ],
+   [
+    5.2549436,
+    -3.8009059
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 236,
   "nb_lots": 2792,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/LAKITE.dwg (1383 lots numérotés)",
-  "nb_lots_carte": 2828
+  "nb_lots_carte": 2828,
+  "plans": [
+   {
+    "titre": "LAKITE (2013) · a86-00000636",
+    "image": "data/plans/a86-00000636.webp",
+    "bounds": [
+     [
+      5.230098,
+      -3.8385299
+     ],
+     [
+      5.2549436,
+      -3.8009059
+     ]
+    ],
+    "code": "a86-00000636"
+   }
+  ],
+  "nb_lots_demandeur": 1157
  },
  {
   "id": "LT041",
@@ -1769,7 +2449,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
-  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)"
+  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT042",
@@ -1800,7 +2482,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
-  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)"
+  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT043",
@@ -1814,7 +2498,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0577/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-12-28",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/MAURIADIAYE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1835,7 +2519,9 @@
   "nb_lots": 223,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 230
+  "nb_lots_carte": 230,
+  "plans": [],
+  "nb_lots_demandeur": 103
  },
  {
   "id": "LT044",
@@ -1849,7 +2535,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0469/MCAU/DGUF/DU/SDAF",
   "date_arrete": "2014-08-18",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_MED_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1863,14 +2549,56 @@
    5.230226,
    -3.846092
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000581.webp",
+  "plan_bounds": [
+   [
+    5.2219134,
+    -3.8625583
+   ],
+   [
+    5.2382929,
+    -3.8333134
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 142,
   "nb_lots": 1238,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DTC/CITE MEDWGS84_UTM30240120251.dxf (1366 lots numérotés)",
-  "nb_lots_carte": 1257
+  "nb_lots_carte": 1257,
+  "plans": [
+   {
+    "titre": "CITE MED (2014) · a86-00000581",
+    "image": "data/plans/a86-00000581.webp",
+    "bounds": [
+     [
+      5.2219134,
+      -3.8625583
+     ],
+     [
+      5.2382929,
+      -3.8333134
+     ]
+    ],
+    "code": "a86-00000581"
+   },
+   {
+    "titre": "CITE MED (2006) · a86-00000903",
+    "image": "data/plans/a86-00000903.webp",
+    "bounds": [
+     [
+      5.2025488,
+      -3.8751707
+     ],
+     [
+      5.2497121,
+      -3.824197
+     ]
+    ],
+    "code": "a86-00000903"
+   }
+  ],
+  "nb_lots_demandeur": 505
  },
  {
   "id": "LT045",
@@ -1905,7 +2633,9 @@
   "nb_lots": 562,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 562
+  "nb_lots_carte": 562,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT046",
@@ -1919,7 +2649,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "0632/MLCVE/DCV/SDA Du 22/06/1998",
   "date_arrete": "1998-06-22",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/MOCKEY-VIllE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1933,14 +2663,41 @@
    5.216656,
    -3.765849
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000142.webp",
+  "plan_bounds": [
+   [
+    5.2087323,
+    -3.7780346
+   ],
+   [
+    5.2259523,
+    -3.7571081
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 105,
   "nb_lots": 1090,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/MOCKEY VILLE.dwg (1683 lots numérotés)",
-  "nb_lots_carte": 1103
+  "nb_lots_carte": 1103,
+  "plans": [
+   {
+    "titre": "GRAND-BASSAM QUARTIER MOCKEY-VILLE (1998) · a86-00000142",
+    "image": "data/plans/a86-00000142.webp",
+    "bounds": [
+     [
+      5.2087323,
+      -3.7780346
+     ],
+     [
+      5.2259523,
+      -3.7571081
+     ]
+    ],
+    "code": "a86-00000142"
+   }
+  ],
+  "nb_lots_demandeur": 669
  },
  {
   "id": "LT047",
@@ -1954,7 +2711,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "0008/MCUH/DU/SDAF",
   "date_arrete": "2006-12-21",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/MOCKEY-VIllE_COMPLEMENTAIRES_famille_ZALASSE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -1968,14 +2725,41 @@
    5.225851,
    -3.764665
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000390.webp",
+  "plan_bounds": [
+   [
+    5.2221493,
+    -3.7693929
+   ],
+   [
+    5.228918,
+    -3.761994
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 16,
   "nb_lots": 125,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DC_REGUL/MOCKEY-VIILE COMPLEMENTAIRECADASTRE.dwg (0 lots numérotés)",
-  "nb_lots_carte": 129
+  "nb_lots_carte": 129,
+  "plans": [
+   {
+    "titre": "MOCKEY-VILLE COMPLEMENTAIRE (2006) · a86-00000390",
+    "image": "data/plans/a86-00000390.webp",
+    "bounds": [
+     [
+      5.2221493,
+      -3.7693929
+     ],
+     [
+      5.228918,
+      -3.761994
+     ]
+    ],
+    "code": "a86-00000390"
+   }
+  ],
+  "nb_lots_demandeur": 86
  },
  {
   "id": "LT048",
@@ -1989,7 +2773,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "0009/MCUH/DU/SDAF",
   "date_arrete": "0200-12-21",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/MOCKEY-VIllE_EXTENSION.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2003,14 +2787,41 @@
    5.223131,
    -3.775722
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000507.webp",
+  "plan_bounds": [
+   [
+    5.2160909,
+    -3.7878943
+   ],
+   [
+    5.2296824,
+    -3.7661848
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 66,
   "nb_lots": 686,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DTC/MOCKEY-VILLE EXTENSION2.dwg (81 lots numérotés)",
-  "nb_lots_carte": 695
+  "nb_lots_carte": 695,
+  "plans": [
+   {
+    "titre": "MOCKEY-VILLE EXTENSION · a86-00000507",
+    "image": "data/plans/a86-00000507.webp",
+    "bounds": [
+     [
+      5.2160909,
+      -3.7878943
+     ],
+     [
+      5.2296824,
+      -3.7661848
+     ]
+    ],
+    "code": "a86-00000507"
+   }
+  ],
+  "nb_lots_demandeur": 537
  },
  {
   "id": "GB060",
@@ -2041,7 +2852,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT049",
@@ -2076,7 +2889,9 @@
   "nb_lots": 26,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "",
-  "nb_lots_carte": 26
+  "nb_lots_carte": 26,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT050",
@@ -2111,7 +2926,9 @@
   "nb_lots": 328,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 351
+  "nb_lots_carte": 351,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT051",
@@ -2146,7 +2963,9 @@
   "nb_lots": 22,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 23
+  "nb_lots_carte": 23,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT052",
@@ -2160,7 +2979,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "19-00068/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2019-12-18",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/Mondoukou_Village_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2174,14 +2993,56 @@
    5.188635,
    -3.672921
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000471.webp",
+  "plan_bounds": [
+   [
+    5.1845776,
+    -3.6796863
+   ],
+   [
+    5.1927058,
+    -3.6672529
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 60,
   "nb_lots": 230,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DMISSA (229 lots numérotés)",
-  "nb_lots_carte": 238
+  "nb_lots_carte": 238,
+  "plans": [
+   {
+    "titre": "MONDOUKOU VILLAGE (2019) · a86-00000471",
+    "image": "data/plans/a86-00000471.webp",
+    "bounds": [
+     [
+      5.1845776,
+      -3.6796863
+     ],
+     [
+      5.1927058,
+      -3.6672529
+     ]
+    ],
+    "code": "a86-00000471"
+   },
+   {
+    "titre": "MONDOUKOU VILLAGE (2019) · a86-00000624",
+    "image": "data/plans/a86-00000624.webp",
+    "bounds": [
+     [
+      5.1838666,
+      -3.6820742
+     ],
+     [
+      5.1925511,
+      -3.6710947
+     ]
+    ],
+    "code": "a86-00000624"
+   }
+  ],
+  "nb_lots_demandeur": 130
  },
  {
   "id": "LT053",
@@ -2212,7 +3073,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
-  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)"
+  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT054",
@@ -2226,7 +3089,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0334/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-11-04",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/MOSSOU_EXTENSION_NORD.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2247,7 +3110,9 @@
   "nb_lots": 852,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (907 lots numérotés)",
-  "nb_lots_carte": 925
+  "nb_lots_carte": 925,
+  "plans": [],
+  "nb_lots_demandeur": 525
  },
  {
   "id": "GB067",
@@ -2278,7 +3143,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB068",
@@ -2309,7 +3176,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT055",
@@ -2344,7 +3213,9 @@
   "nb_lots": 497,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/N'ZIMAKRO VILLAGE.dwg (468 lots numérotés)",
-  "nb_lots_carte": 513
+  "nb_lots_carte": 513,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT056",
@@ -2358,7 +3229,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00066/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-05-14",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/YAKASSE_N_ZIMANKRO_1ere_Tranche_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2368,14 +3239,44 @@
   "conflit": true,
   "actes": false,
   "sur_carte": false,
-  "centre": null,
-  "plan_image": "",
-  "plan_bounds": null,
+  "centre": [
+   5.258842,
+   -3.814764
+  ],
+  "plan_image": "data/plans/a86-00000361.webp",
+  "plan_bounds": [
+   [
+    5.2434508,
+    -3.8247883
+   ],
+   [
+    5.2742329,
+    -3.8047391
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 223,
   "nb_lots": 2640,
   "etat_global": "CONFORME À L’ARRÊTÉ",
-  "observations": ""
+  "observations": "",
+  "plans": [
+   {
+    "titre": "YAKASSE N'ZIMANKRO 1ère TRANCHE (2020) · a86-00000361",
+    "image": "data/plans/a86-00000361.webp",
+    "bounds": [
+     [
+      5.2434508,
+      -3.8247883
+     ],
+     [
+      5.2742329,
+      -3.8047391
+     ]
+    ],
+    "code": "a86-00000361"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT057",
@@ -2389,7 +3290,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00088/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-06-03",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/YAKASSE_N_ZIMANKRO_2_eme_Tranche.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2399,14 +3300,44 @@
   "conflit": true,
   "actes": false,
   "sur_carte": false,
-  "centre": null,
-  "plan_image": "",
-  "plan_bounds": null,
+  "centre": [
+   5.250532,
+   -3.801605
+  ],
+  "plan_image": "data/plans/a86-00000363.webp",
+  "plan_bounds": [
+   [
+    5.2409631,
+    -3.8156352
+   ],
+   [
+    5.2601001,
+    -3.7875741
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 264,
   "nb_lots": 2424,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
-  "observations": ""
+  "observations": "",
+  "plans": [
+   {
+    "titre": "YAKASSE N'ZIMANKRO 2ème TRANCHE (2020) · a86-00000363",
+    "image": "data/plans/a86-00000363.webp",
+    "bounds": [
+     [
+      5.2409631,
+      -3.8156352
+     ],
+     [
+      5.2601001,
+      -3.7875741
+     ]
+    ],
+    "code": "a86-00000363"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT058",
@@ -2430,14 +3361,44 @@
   "conflit": true,
   "actes": false,
   "sur_carte": false,
-  "centre": null,
-  "plan_image": "",
-  "plan_bounds": null,
+  "centre": [
+   5.248073,
+   -3.781689
+  ],
+  "plan_image": "data/plans/a86-00000592.webp",
+  "plan_bounds": [
+   [
+    5.2402605,
+    -3.7953587
+   ],
+   [
+    5.255885,
+    -3.7680203
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 91,
   "nb_lots": 1236,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
-  "observations": ""
+  "observations": "",
+  "plans": [
+   {
+    "titre": "YAKASSE N'ZIMANKRO 3ème TRANCHE (2021) · a86-00000592",
+    "image": "data/plans/a86-00000592.webp",
+    "bounds": [
+     [
+      5.2402605,
+      -3.7953587
+     ],
+     [
+      5.255885,
+      -3.7680203
+     ]
+    ],
+    "code": "a86-00000592"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT059",
@@ -2451,7 +3412,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "19-00018/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2019-08-09",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/OCEAN_CANAL_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2465,14 +3426,41 @@
    5.190634,
    -3.671106
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000368.webp",
+  "plan_bounds": [
+   [
+    5.182366,
+    -3.6799287
+   ],
+   [
+    5.1937627,
+    -3.6647521
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 45,
   "nb_lots": 377,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (377 lots numérotés)",
-  "nb_lots_carte": 385
+  "nb_lots_carte": 385,
+  "plans": [
+   {
+    "titre": "OCEAN-CANAL (2019) · a86-00000368",
+    "image": "data/plans/a86-00000368.webp",
+    "bounds": [
+     [
+      5.182366,
+      -3.6799287
+     ],
+     [
+      5.1937627,
+      -3.6647521
+     ]
+    ],
+    "code": "a86-00000368"
+   }
+  ],
+  "nb_lots_demandeur": 267
  },
  {
   "id": "LT060",
@@ -2503,7 +3491,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
-  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)"
+  "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB075",
@@ -2538,7 +3528,9 @@
   "nb_lots": 131,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 133
+  "nb_lots_carte": 133,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB076",
@@ -2569,7 +3561,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT061",
@@ -2583,7 +3577,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00005/ MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-01-08",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_OULADINE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2597,14 +3591,41 @@
    5.185359,
    -3.650652
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000469.webp",
+  "plan_bounds": [
+   [
+    5.1800691,
+    -3.6551529
+   ],
+   [
+    5.1895192,
+    -3.643086
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 36,
   "nb_lots": 306,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/CITE OULADINE.dwg (0 lots numérotés)",
-  "nb_lots_carte": 312
+  "nb_lots_carte": 312,
+  "plans": [
+   {
+    "titre": "CITE OULADINE (2020) · a86-00000469",
+    "image": "data/plans/a86-00000469.webp",
+    "bounds": [
+     [
+      5.1800691,
+      -3.6551529
+     ],
+     [
+      5.1895192,
+      -3.643086
+     ]
+    ],
+    "code": "a86-00000469"
+   }
+  ],
+  "nb_lots_demandeur": 182
  },
  {
   "id": "LT062",
@@ -2639,7 +3660,9 @@
   "nb_lots": 418,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 450
+  "nb_lots_carte": 450,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT063",
@@ -2653,7 +3676,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0438/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-11-24",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/cite_de_la_paix_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2667,14 +3690,71 @@
    5.244689,
    -3.844337
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000422.webp",
+  "plan_bounds": [
+   [
+    5.2114613,
+    -3.8565094
+   ],
+   [
+    5.264867,
+    -3.8142073
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 302,
   "nb_lots": 1858,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "Complément : 1667 lots et 269 îlots absents de DMISSA ajoutés depuis le scan DU 627 (extraction semi-automatique, OCR, probable ; fichier LT063S_PAIX_COMPLEMENT_SCAN.gpkg). ; source écartée : DTC/CITE DE LA PAIX DEFINITIF.dxf (1675 lots numérotés)",
-  "nb_lots_carte": 3837
+  "nb_lots_carte": 3837,
+  "plans": [
+   {
+    "titre": "CITE DE LA PAIX 1ère PARTIE (2010) · a86-00000422",
+    "image": "data/plans/a86-00000422.webp",
+    "bounds": [
+     [
+      5.2114613,
+      -3.8565094
+     ],
+     [
+      5.264867,
+      -3.8142073
+     ]
+    ],
+    "code": "a86-00000422"
+   },
+   {
+    "titre": "CITE DE LA PAIX (2016) · a86-00000458",
+    "image": "data/plans/a86-00000458.webp",
+    "bounds": [
+     [
+      5.2279392,
+      -3.8554722
+     ],
+     [
+      5.2606735,
+      -3.7985947
+     ]
+    ],
+    "code": "a86-00000458"
+   },
+   {
+    "titre": "CITE DE LA PAIX · a86-00000627",
+    "image": "data/plans/a86-00000627.webp",
+    "bounds": [
+     [
+      5.2307024,
+      -3.8544284
+     ],
+     [
+      5.2568415,
+      -3.8190694
+     ]
+    ],
+    "code": "a86-00000627"
+   }
+  ],
+  "nb_lots_demandeur": 1251
  },
  {
   "id": "LT064",
@@ -2709,7 +3789,9 @@
   "nb_lots": 114,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 1220
+  "nb_lots_carte": 1220,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB081",
@@ -2740,7 +3822,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT065",
@@ -2775,7 +3859,9 @@
   "nb_lots": 1,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 1
+  "nb_lots_carte": 1,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT066",
@@ -2789,7 +3875,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00178/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-09-10",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/LES_PERLES_CANAL_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -2803,14 +3889,41 @@
    5.196925,
    -3.667657
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000362.webp",
+  "plan_bounds": [
+   [
+    5.1871577,
+    -3.7128674
+   ],
+   [
+    5.227632,
+    -3.6616119
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 43,
   "nb_lots": 320,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DC_APPROUVE/LES PERLES DU CANAL.dwg (0 lots numérotés)",
-  "nb_lots_carte": 333
+  "nb_lots_carte": 333,
+  "plans": [
+   {
+    "titre": "LES PERLES DU CANAL · a86-00000362",
+    "image": "data/plans/a86-00000362.webp",
+    "bounds": [
+     [
+      5.1871577,
+      -3.7128674
+     ],
+     [
+      5.227632,
+      -3.6616119
+     ]
+    ],
+    "code": "a86-00000362"
+   }
+  ],
+  "nb_lots_demandeur": 110
  },
  {
   "id": "LT067",
@@ -2845,7 +3958,9 @@
   "nb_lots": 207,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 211
+  "nb_lots_carte": 211,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT068",
@@ -2880,7 +3995,9 @@
   "nb_lots": 219,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 223
+  "nb_lots_carte": 223,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT069",
@@ -2915,7 +4032,9 @@
   "nb_lots": 211,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 217
+  "nb_lots_carte": 217,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB087",
@@ -2946,7 +4065,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB088",
@@ -2977,7 +4098,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB089",
@@ -3005,14 +4128,41 @@
    5.221972,
    -3.701159
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000584.webp",
+  "plan_bounds": [
+   [
+    5.1864055,
+    -3.7217039
+   ],
+   [
+    5.2402421,
+    -3.6836064
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 197,
   "nb_lots": 2164,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 2208
+  "nb_lots_carte": 2208,
+  "plans": [
+   {
+    "titre": "PROJET DE REGULARISATION DU LOTISSEMENT WOSSOUAN DU VILLAGE DE WOSSOUAN (2015) · a86-00000584",
+    "image": "data/plans/a86-00000584.webp",
+    "bounds": [
+     [
+      5.1864055,
+      -3.7217039
+     ],
+     [
+      5.2402421,
+      -3.6836064
+     ]
+    ],
+    "code": "a86-00000584"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT070",
@@ -3026,7 +4176,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0847/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_RAGGI_ANNE-MARIE_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3047,7 +4197,9 @@
   "nb_lots": 82,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 84
+  "nb_lots_carte": 84,
+  "plans": [],
+  "nb_lots_demandeur": 22
  },
  {
   "id": "LT082",
@@ -3061,7 +4213,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "16-0361/ MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2016-11-07",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/CITE_SIRIMA_I_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3075,14 +4227,41 @@
    5.24902,
    -3.832847
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000708.webp",
+  "plan_bounds": [
+   [
+    5.2332736,
+    -3.859371
+   ],
+   [
+    5.257648,
+    -3.8108894
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 13,
   "nb_lots": 149,
   "etat_global": "CONFORME – POSITION À VÉRIFIER",
   "observations": "",
-  "nb_lots_carte": 150
+  "nb_lots_carte": 150,
+  "plans": [
+   {
+    "titre": "CITE SIRIMA I · a86-00000708",
+    "image": "data/plans/a86-00000708.webp",
+    "bounds": [
+     [
+      5.2332736,
+      -3.859371
+     ],
+     [
+      5.257648,
+      -3.8108894
+     ]
+    ],
+    "code": "a86-00000708"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB092",
@@ -3110,14 +4289,41 @@
    5.23713,
    -3.821785
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000669.webp",
+  "plan_bounds": [
+   [
+    5.2312951,
+    -3.8370377
+   ],
+   [
+    5.2425048,
+    -3.8074125
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 67,
   "nb_lots": 769,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 781
+  "nb_lots_carte": 781,
+  "plans": [
+   {
+    "titre": "CITE SIRIMA II ET III · a86-00000669",
+    "image": "data/plans/a86-00000669.webp",
+    "bounds": [
+     [
+      5.2312951,
+      -3.8370377
+     ],
+     [
+      5.2425048,
+      -3.8074125
+     ]
+    ],
+    "code": "a86-00000669"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB093",
@@ -3152,7 +4358,9 @@
   "nb_lots": 214,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 218
+  "nb_lots_carte": 218,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB094",
@@ -3183,7 +4391,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT071",
@@ -3211,14 +4421,41 @@
    5.245676,
    -3.835606
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000637.webp",
+  "plan_bounds": [
+   [
+    5.2360585,
+    -3.8681158
+   ],
+   [
+    5.2742542,
+    -3.8205378
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 102,
   "nb_lots": 785,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "source écartée : DMISSA (785 lots numérotés)",
-  "nb_lots_carte": 803
+  "nb_lots_carte": 803,
+  "plans": [
+   {
+    "titre": "VENISE (2014) · a86-00000637",
+    "image": "data/plans/a86-00000637.webp",
+    "bounds": [
+     [
+      5.2360585,
+      -3.8681158
+     ],
+     [
+      5.2742542,
+      -3.8205378
+     ]
+    ],
+    "code": "a86-00000637"
+   }
+  ],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT072",
@@ -3232,7 +4469,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "03223/MCU/DU/SDAF/SL",
   "date_arrete": "2001-12-11",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/VILLAGE_ARTISANAL_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3246,14 +4483,41 @@
    5.20896,
    -3.762779
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000421.webp",
+  "plan_bounds": [
+   [
+    5.2057365,
+    -3.775559
+   ],
+   [
+    5.2153425,
+    -3.7481996
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 10,
   "nb_lots": 67,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DC_APPROUVE/VILLAGE ARTISANAL.dwg (133 lots numérotés)",
-  "nb_lots_carte": 69
+  "nb_lots_carte": 69,
+  "plans": [
+   {
+    "titre": "VILLAGE ARTISANAL (2001) · a86-00000421",
+    "image": "data/plans/a86-00000421.webp",
+    "bounds": [
+     [
+      5.2057365,
+      -3.775559
+     ],
+     [
+      5.2153425,
+      -3.7481996
+     ]
+    ],
+    "code": "a86-00000421"
+   }
+  ],
+  "nb_lots_demandeur": 19
  },
  {
   "id": "GB097",
@@ -3288,7 +4552,9 @@
   "nb_lots": 74,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 84
+  "nb_lots_carte": 84,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB098",
@@ -3323,7 +4589,9 @@
   "nb_lots": 188,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 194
+  "nb_lots_carte": 194,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB099",
@@ -3354,7 +4622,9 @@
   "nb_ilots": 0,
   "nb_lots": 0,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB100",
@@ -3389,7 +4659,9 @@
   "nb_lots": 171,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 173
+  "nb_lots_carte": 173,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT073",
@@ -3403,7 +4675,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "22-00045/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/Vitre_II_Residentiel_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3424,7 +4696,9 @@
   "nb_lots": 5,
   "etat_global": "ÉCART AVEC L’ARRÊTÉ",
   "observations": "",
-  "nb_lots_carte": 2348
+  "nb_lots_carte": 2348,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT074",
@@ -3459,7 +4733,9 @@
   "nb_lots": 8,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 8
+  "nb_lots_carte": 8,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT075",
@@ -3494,7 +4770,9 @@
   "nb_lots": 306,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 338
+  "nb_lots_carte": 338,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GB104",
@@ -3508,7 +4786,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "",
   "date_arrete": "",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/QUARTIER_YAKASSE_.pdf",
   "etat": "non approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3525,7 +4803,9 @@
   "nb_ilots": 0,
   "nb_lots": 1824,
   "etat_global": "SANS PLAN",
-  "observations": "aucune source géométrique"
+  "observations": "aucune source géométrique",
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT076",
@@ -3560,7 +4840,9 @@
   "nb_lots": 7,
   "etat_global": "VECTORISÉ – PAS D’ARRÊTÉ CHIFFRÉ",
   "observations": "",
-  "nb_lots_carte": 98
+  "nb_lots_carte": 98,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT081",
@@ -3574,7 +4856,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "20-00167/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2020-09-10",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/yakasse_cite_espoir_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3588,14 +4870,41 @@
    5.244185,
    -3.779484
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000457.webp",
+  "plan_bounds": [
+   [
+    5.2415032,
+    -3.7830024
+   ],
+   [
+    5.2460909,
+    -3.7780108
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 13,
   "nb_lots": 51,
   "etat_global": "CONFORME – POSITION À VÉRIFIER",
   "observations": "",
-  "nb_lots_carte": 52
+  "nb_lots_carte": 52,
+  "plans": [
+   {
+    "titre": "YAKASSE CITE ESPOIR (2020) · a86-00000457",
+    "image": "data/plans/a86-00000457.webp",
+    "bounds": [
+     [
+      5.2415032,
+      -3.7830024
+     ],
+     [
+      5.2460909,
+      -3.7780108
+     ]
+    ],
+    "code": "a86-00000457"
+   }
+  ],
+  "nb_lots_demandeur": 5
  },
  {
   "id": "LT077",
@@ -3609,7 +4918,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "19-00039/MCLU/DGUF/DU/SDAPU",
   "date_arrete": "2019-10-07",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/YAKASSE_EXTENSION_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3623,14 +4932,56 @@
    5.236981,
    -3.771942
   ],
-  "plan_image": "",
-  "plan_bounds": null,
+  "plan_image": "data/plans/a86-00000692.webp",
+  "plan_bounds": [
+   [
+    5.2340309,
+    -3.7762892
+   ],
+   [
+    5.2392895,
+    -3.768522
+   ]
+  ],
   "plan_tuiles": "",
   "nb_ilots": 14,
   "nb_lots": 130,
   "etat_global": "CONFORME À L’ARRÊTÉ",
   "observations": "source écartée : DMISSA (132 lots numérotés)",
-  "nb_lots_carte": 134
+  "nb_lots_carte": 134,
+  "plans": [
+   {
+    "titre": "YAKASSE EXTENSION (2019) · a86-00000692",
+    "image": "data/plans/a86-00000692.webp",
+    "bounds": [
+     [
+      5.2340309,
+      -3.7762892
+     ],
+     [
+      5.2392895,
+      -3.768522
+     ]
+    ],
+    "code": "a86-00000692"
+   },
+   {
+    "titre": "YAKASSE  EXTENSION (2019) · a86-00000693",
+    "image": "data/plans/a86-00000693.webp",
+    "bounds": [
+     [
+      5.2339121,
+      -3.7755874
+     ],
+     [
+      5.23917,
+      -3.768555
+     ]
+    ],
+    "code": "a86-00000693"
+   }
+  ],
+  "nb_lots_demandeur": 68
  },
  {
   "id": "LT078",
@@ -3644,7 +4995,7 @@
   "localite": "Grand-Bassam",
   "num_arrete": "14-0852/MCLAU/DGUF/DU/SDAF",
   "date_arrete": "2014-09-26",
-  "arrete_pdf": "",
+  "arrete_pdf": "data/bibliotheque/secteur/pdf/YAKASSE_RESIDENTIEL_.pdf",
   "etat": "approuvé",
   "statut": "normal",
   "demandeur": "",
@@ -3665,7 +5016,9 @@
   "nb_lots": 743,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 752
+  "nb_lots_carte": 752,
+  "plans": [],
+  "nb_lots_demandeur": 176
  },
  {
   "id": "LT079",
@@ -3700,7 +5053,9 @@
   "nb_lots": 1,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "",
-  "nb_lots_carte": 1
+  "nb_lots_carte": 1,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "LT080",
@@ -3735,7 +5090,9 @@
   "nb_lots": 1,
   "etat_global": "PLAN NON EXPLOITABLE / À VECTORISER",
   "observations": "aucune source vectorielle exploitable (pas de polygones de lots ou coordonnées locales)",
-  "nb_lots_carte": 1
+  "nb_lots_carte": 1,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GBP01",
@@ -3770,7 +5127,9 @@
   "nb_lots": 1,
   "etat_global": "",
   "observations": "absent du tableau d'état",
-  "nb_lots_carte": 1
+  "nb_lots_carte": 1,
+  "plans": [],
+  "nb_lots_demandeur": 0
  },
  {
   "id": "GBP02",
@@ -3805,6 +5164,8 @@
   "nb_lots": 0,
   "etat_global": "",
   "observations": "absent du tableau d'état",
-  "nb_lots_carte": 0
+  "nb_lots_carte": 0,
+  "plans": [],
+  "nb_lots_demandeur": 0
  }
 ]
